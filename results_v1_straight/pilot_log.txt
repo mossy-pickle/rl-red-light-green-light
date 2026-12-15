@@ -1,0 +1,24 @@
+Calibrating scripted agent and T_script ...
+  theta= 90  finish=0.000  median=infs
+  theta=120  finish=0.012  median=40.43s
+  theta=140  finish=0.935  median=42.87s
+  theta=150  finish=0.998  median=43.23s
+  theta=155  finish=1.000  median=44.23s
+  theta=160  finish=1.000  median=45.92s
+  theta=162  finish=1.000  median=47.57s
+  theta=164  finish=1.000  median=49.85s
+  theta=166  finish=1.000  median=52.52s
+  theta=168  finish=1.000  median=56.55s
+  theta=170  finish=1.000  median=62.68s
+  theta=175  finish=1.000  median=93.15s
+  -> scripted threshold = 150
+  T_script = 42.93s  (finish with long limit 0.999, at 2.0x 1.000)
+T_script = 42.93s, scripted threshold = 150, exploration = obs_conditioned
+run          blue first50  blue last100  orange first50  orange last100
+1-uniform           0.000         0.000           0.000           0.000
+2-fb1               0.000         0.000           0.000           0.000
+3-fb1-3000          0.000         0.678           0.000           0.416
+4-fb2               0.000         0.048           0.000           0.304
+5-fb2-ft01          0.012         0.022           0.124           0.294
+6-fb2-ft03          0.448         0.866           0.660           0.550
+.venv/bin/python run_all.py --pilot  407.25s user 1.85s system 150% cpu 4:32.68 total

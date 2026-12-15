@@ -1,0 +1,61 @@
+
+main grid, 800 base episodes, 30 seeds
+  correlation of final finish rate with share of time green: Q +0.83, D +0.83
+  seed11 green 1.2s red 3.5s  green share 0.25  scripted 0.07 | Q final 0.00 (peak 0.00, timeouts 0.93) | D final 0.00 (peak 0.00)
+  seed 3 green 2.5s red 5.1s  green share 0.33  scripted 0.84 | Q final 0.00 (peak 0.02, timeouts 0.80) | D final 0.20 (peak 0.41)
+  seed26 green 1.1s red 1.9s  green share 0.37  scripted 0.89 | Q final 0.00 (peak 0.36, timeouts 0.81) | D final 0.02 (peak 0.43)
+  seed 7 green 2.8s red 4.4s  green share 0.39  scripted 1.00 | Q final 0.03 (peak 0.06, timeouts 0.72) | D final 0.38 (peak 0.40)
+  seed24 green 1.7s red 2.5s  green share 0.41  scripted 0.99 | Q final 0.00 (peak 0.01, timeouts 0.73) | D final 0.18 (peak 0.37)
+  seed19 green 2.5s red 3.1s  green share 0.44  scripted 0.99 | Q final 0.09 (peak 0.29, timeouts 0.54) | D final 0.45 (peak 0.54)
+  seed21 green 1.6s red 2.0s  green share 0.45  scripted 1.00 | Q final 0.03 (peak 0.09, timeouts 0.77) | D final 0.14 (peak 0.22)
+  seed25 green 2.4s red 2.7s  green share 0.46  scripted 1.00 | Q final 0.01 (peak 0.01, timeouts 0.47) | D final 0.41 (peak 0.41)
+  seed 6 green 3.3s red 3.8s  green share 0.47  scripted 1.00 | Q final 0.46 (peak 0.46, timeouts 0.18) | D final 0.51 (peak 0.52)
+  seed13 green 4.6s red 4.5s  green share 0.51  scripted 1.00 | Q final 0.68 (peak 0.68, timeouts 0.03) | D final 0.70 (peak 0.74)
+  seed 4 green 2.8s red 2.6s  green share 0.51  scripted 1.00 | Q final 0.39 (peak 0.56, timeouts 0.17) | D final 0.46 (peak 0.64)
+  seed12 green 4.4s red 4.0s  green share 0.52  scripted 1.00 | Q final 0.78 (peak 0.81, timeouts 0.00) | D final 0.72 (peak 0.77)
+  seed 8 green 4.0s red 3.5s  green share 0.53  scripted 1.00 | Q final 0.53 (peak 0.62, timeouts 0.00) | D final 0.62 (peak 0.74)
+  seed29 green 3.5s red 2.9s  green share 0.55  scripted 1.00 | Q final 0.71 (peak 0.72, timeouts 0.00) | D final 0.70 (peak 0.70)
+  seed 9 green 3.7s red 2.9s  green share 0.56  scripted 0.99 | Q final 0.76 (peak 0.76, timeouts 0.00) | D final 0.60 (peak 0.61)
+  seed14 green 4.0s red 2.9s  green share 0.58  scripted 1.00 | Q final 0.59 (peak 0.59, timeouts 0.14) | D final 0.72 (peak 0.74)
+  seed20 green 3.9s red 2.8s  green share 0.58  scripted 1.00 | Q final 0.64 (peak 0.64, timeouts 0.01) | D final 0.75 (peak 0.75)
+  seed17 green 5.8s red 4.0s  green share 0.59  scripted 1.00 | Q final 0.85 (peak 0.85, timeouts 0.00) | D final 0.77 (peak 0.78)
+  seed28 green 4.4s red 3.0s  green share 0.59  scripted 1.00 | Q final 0.70 (peak 0.70, timeouts 0.00) | D final 0.61 (peak 0.64)
+  seed22 green 5.7s red 3.8s  green share 0.60  scripted 1.00 | Q final 0.78 (peak 0.78, timeouts 0.00) | D final 0.76 (peak 0.79)
+  seed23 green 3.0s red 1.9s  green share 0.62  scripted 0.99 | Q final 0.75 (peak 0.75, timeouts 0.00) | D final 0.59 (peak 0.59)
+  seed27 green 4.0s red 2.4s  green share 0.62  scripted 0.99 | Q final 0.72 (peak 0.72, timeouts 0.01) | D final 0.77 (peak 0.77)
+  seed 1 green 4.4s red 2.4s  green share 0.65  scripted 1.00 | Q final 0.84 (peak 0.84, timeouts 0.01) | D final 0.74 (peak 0.74)
+  seed16 green 4.1s red 2.1s  green share 0.65  scripted 1.00 | Q final 0.80 (peak 0.80, timeouts 0.00) | D final 0.66 (peak 0.67)
+  seed 2 green 4.7s red 2.3s  green share 0.67  scripted 0.99 | Q final 0.78 (peak 0.78, timeouts 0.00) | D final 0.77 (peak 0.77)
+  seed15 green 4.0s red 1.6s  green share 0.71  scripted 1.00 | Q final 0.80 (peak 0.80, timeouts 0.00) | D final 0.72 (peak 0.72)
+  seed18 green 3.0s red 1.1s  green share 0.74  scripted 0.99 | Q final 0.63 (peak 0.63, timeouts 0.00) | D final 0.50 (peak 0.61)
+  seed 0 green 5.2s red 1.5s  green share 0.77  scripted 1.00 | Q final 0.87 (peak 0.88, timeouts 0.00) | D final 0.88 (peak 0.90)
+  seed 5 green 5.0s red 1.4s  green share 0.78  scripted 1.00 | Q final 0.71 (peak 0.71, timeouts 0.00) | D final 0.81 (peak 0.81)
+  seed10 green 5.3s red 1.4s  green share 0.80  scripted 1.00 | Q final 0.80 (peak 0.80, timeouts 0.00) | D final 0.86 (peak 0.86)
+
+long pilot, 3,000 base episodes, 8 seeds
+  correlation of final finish rate with share of time green: Q +0.66, D +0.71
+  seed 2 green 2.0s red 3.5s  green share 0.36  scripted 0.94 | Q final 0.01 (peak 0.89, timeouts 0.94) | D final 0.25 (peak 0.76)
+  seed 3 green 3.2s red 5.5s  green share 0.37  scripted 0.99 | Q final 0.89 (peak 0.96, timeouts 0.02) | D final 0.59 (peak 0.81)
+  seed 1 green 2.4s red 3.6s  green share 0.39  scripted 0.97 | Q final 0.12 (peak 0.47, timeouts 0.73) | D final 0.42 (peak 0.59)
+  seed 7 green 1.5s red 2.0s  green share 0.43  scripted 1.00 | Q final 0.09 (peak 0.96, timeouts 0.81) | D final 0.27 (peak 0.80)
+  seed 5 green 5.9s red 5.5s  green share 0.52  scripted 1.00 | Q final 0.99 (peak 0.99, timeouts 0.00) | D final 0.92 (peak 0.95)
+  seed 0 green 2.8s red 2.4s  green share 0.54  scripted 1.00 | Q final 0.92 (peak 0.93, timeouts 0.00) | D final 0.57 (peak 0.79)
+  seed 4 green 3.2s red 1.5s  green share 0.68  scripted 1.00 | Q final 0.97 (peak 0.97, timeouts 0.00) | D final 0.71 (peak 0.76)
+  seed 6 green 5.5s red 1.6s  green share 0.77  scripted 1.00 | Q final 0.98 (peak 0.99, timeouts 0.00) | D final 0.87 (peak 0.91)
+
+fine-tune phases, 30 seeds: correlation of final finish rate with green share in the last 100 episodes
+  CONTROL      ft      r Q +0.72 D +0.74 | share<=0.46 (5 seeds): Q 0.48 D 0.37 | above: Q 0.90 D 0.73
+     lowest green share seeds: [(0, 0.26, 0.0, 0.03), (14, 0.31, 0.0, 0.13), (13, 0.41, 0.75, 0.45), (21, 0.42, 0.75, 0.65), (6, 0.45, 0.88, 0.61), (23, 0.49, 0.84, 0.65)] | starts at 3.5 2.75
+  CONTROL      scratch r Q +0.86 D +0.79 | share<=0.46 (7 seeds): Q 0.02 D 0.23 | above: Q 0.67 D 0.67
+  T1.0         ft      r Q +0.81 D +0.88 | share<=0.46 (9 seeds): Q 0.00 D 0.01 | above: Q 0.40 D 0.57
+  T1.0         scratch r Q +0.60 D +0.84 | share<=0.46 (7 seeds): Q 0.00 D 0.00 | above: Q 0.11 D 0.48
+  T1.25        ft      r Q +0.69 D +0.70 | share<=0.46 (6 seeds): Q 0.00 D 0.09 | above: Q 0.52 D 0.57
+  T1.25        scratch r Q +0.61 D +0.82 | share<=0.46 (11 seeds): Q 0.01 D 0.12 | above: Q 0.18 D 0.62
+  T1.5         ft      r Q +0.82 D +0.86 | share<=0.46 (12 seeds): Q 0.04 D 0.12 | above: Q 0.82 D 0.74
+  T1.5         scratch r Q +0.74 D +0.62 | share<=0.46 (6 seeds): Q 0.02 D 0.28 | above: Q 0.33 D 0.59
+  T3.0         ft      r Q +0.51 D +0.55 | share<=0.46 (9 seeds): Q 0.73 D 0.47 | above: Q 0.90 D 0.69
+  T3.0         scratch r Q +0.79 D +0.61 | share<=0.46 (4 seeds): Q 0.21 D 0.30 | above: Q 0.75 D 0.69
+  ICE-mid-0.6  ft      r Q +0.58 D +0.53 | share<=0.46 (2 seeds): Q 0.06 D 0.18 | above: Q 0.75 D 0.59
+  ICE-mid-0.6  scratch r Q +0.65 D +0.59 | share<=0.46 (7 seeds): Q 0.01 D 0.15 | above: Q 0.27 D 0.47
+  BRIDGE-wide  ft      r Q +0.67 D +0.57 | share<=0.46 (5 seeds): Q 0.09 D 0.14 | above: Q 0.27 D 0.23
+  BRIDGE-wide  scratch r Q +nan D +nan | share<=0.46 (9 seeds): Q 0.00 D 0.00 | above: Q 0.00 D 0.00

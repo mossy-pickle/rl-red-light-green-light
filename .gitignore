@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# Trained tables and models (~13 GB). Regenerate with run_all.py.
+*.npy
+*.pkl
+# Rendered clips. Regenerate with cinema.render_run.
+results/clips/
+*.mp4

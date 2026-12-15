@@ -1,0 +1,33 @@
+[   398s] seed6 base
+[   456s] seed0 base
+[   461s] seed2 base
+[   479s] seed4 base
+[   508s] seed7 base
+[   545s] seed3 base
+[   609s] seed5 base
+[   743s] seed1 base
+[  1158s] seed0 y_reward
+[  1171s] seed0 path_walkstart
+[  1184s] seed2 y_reward
+[  1199s] seed6 y_reward
+[  1266s] seed4 y_reward
+[  1275s] seed6 path_walkstart
+[  1320s] seed2 path_walkstart
+[  1409s] seed4 path_walkstart
+[  1528s] seed7 y_reward
+[  1781s] seed3 y_reward
+[  1844s] seed3 path_walkstart
+[  1851s] seed7 path_walkstart
+[  1857s] seed5 y_reward
+[  1919s] seed1 y_reward
+[  1923s] seed5 path_walkstart
+[  1980s] seed1 path_walkstart
+finished in 33.0 min
+BASE, 3,000 episodes: finish rate by block, mean of 8 seeds
+  Q {400: 0.0, 800: 0.22, 1200: 0.51, 1600: 0.53, 2000: 0.65, 2400: 0.55, 2800: 0.75} | last 100 per seed [0.92, 0.12, 0.01, 0.89, 0.97, 0.99, 0.98, 0.09] | timeouts last 100 0.31
+  D {400: 0.01, 800: 0.38, 1200: 0.47, 1600: 0.46, 2000: 0.54, 2400: 0.46, 2800: 0.57} | last 100 per seed [0.57, 0.42, 0.25, 0.59, 0.71, 0.92, 0.87, 0.27] | timeouts last 100 0.04
+BRIDGE-wide, 3,000 episodes from the long base
+  y_reward        Q: team {100: 0.37, 800: 0.27, 1600: 0.31, 2400: 0.51, 3000: 0.47} | outer finish 0.10 (2nd lane 0.17, edge 0.04), out before wall 0.14, at/after 0.18, timeout 0.57 | inner finish 0.38 | outer per seed [0.0, 0.19, 0.01, 0.15, 0.0, 0.49, 0.0, 0.0]
+  y_reward        D: team {100: 0.17, 800: 0.22, 1600: 0.27, 2400: 0.45, 3000: 0.38} | outer finish 0.07 (2nd lane 0.08, edge 0.07), out before wall 0.34, at/after 0.37, timeout 0.22 | inner finish 0.28 | outer per seed [0.05, 0.14, 0.1, 0.05, 0.15, 0.06, 0.03, 0.03]
+  path_walkstart  Q: team {100: 0.32, 800: 0.31, 1600: 0.49, 2400: 0.65, 3000: 0.61} | outer finish 0.47 (2nd lane 0.51, edge 0.42), out before wall 0.13, at/after 0.28, timeout 0.12 | inner finish 0.58 | outer per seed [0.59, 0.7, 0.0, 0.24, 0.31, 0.91, 0.64, 0.34]
+  path_walkstart  D: team {100: 0.25, 800: 0.23, 1600: 0.36, 2400: 0.44, 3000: 0.46} | outer finish 0.12 (2nd lane 0.16, edge 0.08), out before wall 0.27, at/after 0.42, timeout 0.19 | inner finish 0.37 | outer per seed [0.1, 0.19, 0.07, 0.04, 0.28, 0.15, 0.09, 0.06]

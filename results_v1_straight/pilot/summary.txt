@@ -1,0 +1,17 @@
+handoff 7, run step by step. Seed 0. Each line of the printed table is
+one decision in the chain documented in NOTES.md:
+  1 uniform   proposal as written: uniform epsilon-greedy, tol 0.1
+  2 fb1       fallback 1 (observation-conditioned exploration), tol 0.1
+  3 fb1-3000  same, 3000 episodes (is 0.1 learnable at all?)
+  4 fb2       fallback 2: base training at tol 0.3
+  5 fb2-ft01  fine-tune (4) on the UNCHANGED base game at tol 0.1, as the
+              handoff prescribes -> does the curriculum transfer?
+  6 fb2-ft03  fine-tune (4) on the unchanged base game at tol 0.3
+
+run          blue first50  blue last100  orange first50  orange last100
+1-uniform           0.000         0.000           0.000           0.000
+2-fb1               0.000         0.000           0.000           0.000
+3-fb1-3000          0.000         0.678           0.000           0.416
+4-fb2               0.000         0.048           0.000           0.304
+5-fb2-ft01          0.012         0.022           0.124           0.294
+6-fb2-ft03          0.448         0.866           0.660           0.550

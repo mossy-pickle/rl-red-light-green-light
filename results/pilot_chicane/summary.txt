@@ -1,0 +1,38 @@
+Chicane / strafe-in-base pilot (seed 0, base game). Finish rate over the LAST 100
+episodes (Q-learning / Dyna-Q) and total episodes. Scripts: pilot*.py; logs: *_log.csv.
+
+0-chicane-x-vy-y               0.00 / 0.00  (800 eps)  chicane, strafe, handoff state (x, vy), y progress
+A-straight6-E1                 0.00 / 0.01  (800 eps)  straight + strafe, state uses |v| (edges .1/.3/.6/1/1.5)
+B-straight6-E2                 0.00 / 0.10  (800 eps)  straight + strafe, state uses |v| (edges .1/.2/.4/.8/1.5)
+C-chic-y-E1                    0.00 / 0.00  (800 eps)  chicane, |v| state
+D-chic-path-E1                 0.00 / 0.00  (800 eps)  chicane, |v| state, path progress
+E-chic-path-E2                 0.00 / 0.00  (800 eps)  chicane, |v| state (E2), path progress
+F-straight4-E1                 0.65 / 0.67  (800 eps)  straight 4 actions, |v| state
+G-straight6-gap-vy             0.00 / 0.02  (800 eps)  straight + strafe, lateral = direction to opening
+H-straight6-gap-spd            0.00 / 0.00  (800 eps)  straight + strafe, opening direction, |v|
+I-chic-gap-vy-path             0.00 / 0.00  (800 eps)  chicane, opening direction, path progress
+J-chic-gap-spd-path            0.00 / 0.00  (800 eps)  chicane, opening direction, |v|, path progress
+K-chic-gap-spd-y               0.00 / 0.00  (800 eps)  chicane, opening direction, |v|
+L-chic-gap-vy-y                0.00 / 0.00  (800 eps)  chicane, opening direction
+M-straight6-strafe-noop        0.00 / 0.00  (800 eps)  straight + strafe actions that do nothing physically
+N-straight6-strafe-gentle      0.22 / 0.48  (800 eps)  straight + strafe capped at 0.25 m/s
+P-straight6-x-vy               0.16 / 0.24  (2500 eps)  straight + strafe, 2500 base episodes
+P1-full-path                   0.00 / 0.00  (800 eps)  chicane, path-progress reward
+P2-shallow-y                   0.00 / 0.00  (800 eps)  shallow chicane (outer lanes only)
+P3-shallow-path                0.00 / 0.00  (800 eps)  shallow chicane, path progress
+Q-chic-x-vy-y                  0.01 / 0.05  (2500 eps)  chicane, 2500 base episodes
+R-chic-gap-vy-path             0.06 / 0.32  (2500 eps)  chicane, opening direction, path progress, 2500 episodes
+S-chic-gap-spd-path            0.00 / 0.00  (2500 eps)  chicane, opening direction, |v|, path progress, 2500 episodes
+S1-straight-4act               0.87 / 0.88  (800 eps)  straight map, 4 actions (the proposal) - control
+S2-straight-6act               0.00 / 0.00  (800 eps)  straight map + strafe actions (no walls)
+S3-straight-6act-T86           0.00 / 0.00  (800 eps)  same, base time limit 86 s
+T-chic-x-spd-path              0.00 / 0.05  (2500 eps)  chicane, |v|, path progress, 2500 episodes
+U-straight6-y150               0.00 / 0.06  (800 eps)  straight + strafe, explore only if yaw_obs > 150
+V-straight6-y165               0.00 / 0.00  (800 eps)  same, > 165
+W-chic-gap-path-y150           0.00 / 0.00  (800 eps)  chicane, opening direction, path progress, explore > 150
+X-chic-gap-path-y165           0.00 / 0.00  (800 eps)  same, > 165
+Y-straight4-y150               0.19 / 0.41  (800 eps)  straight 4 actions, explore > 150
+Z1-straight6-stillprior        0.00 / 0.00  (800 eps)  straight + strafe, untried STILL preferred (+0.01)
+Z2-chic-gap-path-stillprior    0.00 / 0.02  (800 eps)  chicane, opening dir, path, STILL prior
+Z3-chic-x-y-stillprior         0.00 / 0.00  (800 eps)  chicane, STILL prior
+Z4-straight4-stillprior        0.00 / 0.31  (800 eps)  straight 4 actions, STILL prior

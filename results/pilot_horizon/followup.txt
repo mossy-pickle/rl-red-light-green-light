@@ -1,0 +1,9 @@
+BRIDGE-wide, outer lanes after fine-tuning, 8 seeds x 40 evaluation episodes (6.2 min)
+  y reward                   Q: team final 0.18 | outer: finish 0.01, out before wall 0.15, out at/after wall 0.16, timeout 0.67, moved inward +0.17 m | per seed [0.06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.05]
+  y reward                   D: team final 0.17 | outer: finish 0.00, out before wall 0.31, out at/after wall 0.31, timeout 0.37, moved inward +0.37 m | per seed [0.0, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01]
+  y reward + walk start      Q: team final 0.28 | outer: finish 0.00, out before wall 0.21, out at/after wall 0.24, timeout 0.55, moved inward +0.35 m | per seed [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  y reward + walk start      D: team final 0.29 | outer: finish 0.00, out before wall 0.44, out at/after wall 0.28, timeout 0.28, moved inward +0.65 m | per seed [0.0, 0.0, 0.01, 0.02, 0.0, 0.0, 0.0, 0.0]
+  path reward                Q: team final 0.25 | outer: finish 0.03, out before wall 0.34, out at/after wall 0.38, timeout 0.24, moved inward +1.37 m | per seed [0.0, 0.15, 0.05, 0.0, 0.0, 0.0, 0.08, 0.0]
+  path reward                D: team final 0.24 | outer: finish 0.01, out before wall 0.39, out at/after wall 0.48, timeout 0.12, moved inward +1.40 m | per seed [0.0, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.06]
+  path reward + walk start   Q: team final 0.35 | outer: finish 0.05, out before wall 0.30, out at/after wall 0.36, timeout 0.28, moved inward +1.39 m | per seed [0.08, 0.0, 0.0, 0.01, 0.01, 0.18, 0.14, 0.0]
+  path reward + walk start   D: team final 0.31 | outer: finish 0.08, out before wall 0.31, out at/after wall 0.53, timeout 0.09, moved inward +1.02 m | per seed [0.2, 0.0, 0.0, 0.16, 0.1, 0.05, 0.12, 0.0]

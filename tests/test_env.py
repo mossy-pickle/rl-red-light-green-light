@@ -7,6 +7,7 @@ import os
 import numpy as np
 import pytest
 
+from rlgl import training
 from rlgl.agents import (BASE_ACTIONS, N_STATES, STATE_SHAPE, DynaQAgent, QAgent,
                          discretize)
 from rlgl.config import BASE, VARIANT_BY_NAME, Config
@@ -296,3 +297,79 @@ def test_scripted_finishes_95_percent_at_2x():
         th, t_script = 150, 48.0
     rows, _ = run_scripted(CFG, BASE, t_script, 99, 30, th, "test", drift=False)
     assert np.mean([r["finish_rate"] for r in rows]) >= 0.95
+
+
+# ------------------------------------------------------- second-grid options
+NEW = CFG.with_physics(matched_light=True, progress="path", r_timeout=-100.0, late_pace=0.7)
+
+
+def _lights(cfg, variant, tag, n=4, start=0, seed=3):
+    """(means, first green steps) of n episodes cut short after different lengths."""
+    env = training.make_env(cfg, variant, 40.0, seed, tag, light_start=start)
+    out = []
+    for e in range(n):
+        env.reset()
+        out.append((env.doll.mu_green, env.doll.mu_red, env.doll.phase_left))
+        for _ in range(50 * (len(tag) + e)):
+            if not env.done:
+                env.step([0] * env.n)
+    return out
+
+
+def test_matched_light_ignores_map_and_tag_and_continues():
+    a = _lights(NEW, BASE, "base", n=6)
+    assert a == _lights(NEW, VARIANT_BY_NAME["BRIDGE-wide"], "another-tag", n=6)
+    assert a[4:] == _lights(NEW, BASE, "x", n=2, start=4)         # phase 2 carries on
+    assert a != _lights(NEW, BASE, "base", n=6, seed=4)
+    assert len({m[0] for m in a}) == 6                            # and it does drift
+
+
+def test_timeout_penalty_is_terminal_and_off_by_default():
+    for cfg, r, term in ((CFG, -0.1, False), (NEW, -100.1, True)):
+        env = training.make_env(cfg, BASE, 1.0, 0, "t")
+        env.reset()
+        while not env.done:
+            res = env.step([0] * env.n)
+        assert res.rewards[0] == pytest.approx(r) and res.terminal[0] is term
+
+
+def test_late_bit_and_table_size():
+    env = training.make_env(NEW, BASE, 40.0, 0, "t")               # limit 80 s
+    obs = env.reset()
+    assert obs[0].late == 0
+    while env.t < 1200:                                            # 40 s left: needs 0.75 m/s
+        obs = env.step([0] * env.n).obs
+    assert obs[0].late == 1 and N_STATES <= discretize(obs[0]) < 2 * N_STATES
+    a = make_team_agents(NEW, 0, BASE)[0]
+    assert a.q_array().shape == (2,) + STATE_SHAPE + (6,)
+
+
+def test_hidden_ice_is_the_same_ice_without_the_flag():
+    seen = {}
+    for name in ("ICE-mid-0.6", "HIDDEN-ICE-0.6"):
+        env = training.make_env(CFG, VARIANT_BY_NAME[name], 40.0, 0, "t")
+        env.reset()
+        env.b.y[0], env.b.vy[0] = 14.0, 1.0
+        o = env.step([0] * env.n).obs[0]
+        seen[name] = (o.y, o.vy), o.surface
+    assert seen["ICE-mid-0.6"][0] == seen["HIDDEN-ICE-0.6"][0]
+    assert (seen["ICE-mid-0.6"][1], seen["HIDDEN-ICE-0.6"][1]) == (1, 0)
+
+
+def test_exam_is_repeatable_and_does_not_touch_training(tmp_path):
+    cfg = NEW.with_protocol(exam_episodes=2)
+    agents = make_team_agents(cfg, 0, BASE)
+    assert str(training.exam(cfg, BASE, 5.0, agents)) == str(training.exam(cfg, BASE, 5.0, agents))
+    rows = [training.train_phase(c, BASE, 5.0, 0, str(tmp_path / n), 4, (0.3, 0.1, 1.0))
+            for n, c in (("a", cfg), ("b", cfg.with_protocol(exam_every=2)))]
+    strip = lambda rs: [{k: str(v) for k, v in r.items()} for r in rs]
+    assert strip(rows[0]) == strip(rows[1]) and (tmp_path / "b" / "exam.csv").exists()
+
+
+def test_forgotten_model_keeps_q(tmp_path):
+    cfg = NEW.with_protocol(exam_episodes=1)
+    training.train_phase(cfg, BASE, 5.0, 0, str(tmp_path / "base"), 2, (0.3, 0.1, 1.0))
+    fresh = make_team_agents(cfg, 0, BASE)
+    load_tables(fresh, tmp_path / "base", with_model=False)
+    assert fresh[1].model == {} and np.array_equal(
+        fresh[1].q_array(), np.load(tmp_path / "base" / "Q_orange.npy")[0])

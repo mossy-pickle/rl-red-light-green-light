@@ -1,0 +1,121 @@
+[   405s] ('none', 2, 'base')
+[   405s] ('penalty', 2, 'base')
+[   416s] ('penalty_late', 2, 'base')
+[   460s] ('none', 1, 'base')
+[   463s] ('penalty', 1, 'base')
+[   470s] ('penalty_late', 1, 'base')
+[   482s] ('none', 0, 'base')
+[   482s] ('penalty', 0, 'base')
+[   489s] ('penalty_late', 0, 'base')
+[   882s] ('none', 3, 'base')
+[   883s] ('penalty', 3, 'base')
+[   886s] ('none', 4, 'base')
+[   890s] ('penalty', 4, 'base')
+[   903s] ('penalty_late', 4, 'base')
+[   905s] ('penalty_late', 3, 'base')
+[   990s] ('none', 5, 'base')
+[   990s] ('penalty', 5, 'base')
+[  1004s] ('penalty_late', 5, 'base')
+[  1367s] ('none', 7, 'base')
+[  1383s] ('penalty', 7, 'base')
+[  1394s] ('penalty_late', 7, 'base')
+[  1443s] ('none', 2, 'T1.0/ft')
+[  1444s] ('none', 2, 'CONTROL/ft')
+[  1459s] ('penalty', 2, 'CONTROL/ft')
+[  1470s] ('none', 6, 'base')
+[  1476s] ('penalty', 6, 'base')
+[  1481s] ('penalty_late', 6, 'base')
+[  1817s] ('penalty', 2, 'T1.0/ft')
+[  1838s] ('penalty_late', 2, 'CONTROL/ft')
+[  1856s] ('penalty_late', 2, 'T1.0/ft')
+[  1911s] ('none', 1, 'CONTROL/ft')
+[  1911s] ('none', 1, 'T1.0/ft')
+[  1924s] ('penalty', 1, 'CONTROL/ft')
+[  1936s] ('penalty', 1, 'T1.0/ft')
+[  1952s] ('penalty_late', 1, 'CONTROL/ft')
+[  1970s] ('penalty_late', 1, 'T1.0/ft')
+[  2325s] ('none', 0, 'CONTROL/ft')
+[  2325s] ('none', 0, 'T1.0/ft')
+[  2365s] ('penalty', 0, 'CONTROL/ft')
+[  2400s] ('penalty', 0, 'T1.0/ft')
+[  2410s] ('penalty_late', 0, 'T1.0/ft')
+[  2433s] ('penalty_late', 0, 'CONTROL/ft')
+[  2572s] ('none', 3, 'T1.0/ft')
+[  2847s] ('none', 3, 'CONTROL/ft')
+[  2871s] ('penalty', 3, 'CONTROL/ft')
+[  2938s] ('none', 4, 'T1.0/ft')
+[  2943s] ('penalty', 3, 'T1.0/ft')
+[  2973s] ('penalty', 4, 'T1.0/ft')
+[  2979s] ('none', 4, 'CONTROL/ft')
+[  3057s] ('penalty', 4, 'CONTROL/ft')
+[  3100s] ('penalty_late', 4, 'CONTROL/ft')
+[  3146s] ('penalty_late', 4, 'T1.0/ft')
+[  3468s] ('penalty_late', 3, 'T1.0/ft')
+[  3519s] ('none', 5, 'T1.0/ft')
+[  3519s] ('none', 5, 'CONTROL/ft')
+[  3551s] ('penalty', 5, 'CONTROL/ft')
+[  3554s] ('penalty', 5, 'T1.0/ft')
+[  3647s] ('penalty_late', 5, 'CONTROL/ft')
+[  3706s] ('penalty_late', 5, 'T1.0/ft')
+[  3731s] ('none', 7, 'CONTROL/ft')
+[  3798s] ('penalty_late', 3, 'CONTROL/ft')
+[  4024s] ('none', 7, 'T1.0/ft')
+[  4071s] ('penalty', 7, 'T1.0/ft')
+[  4083s] ('penalty', 7, 'CONTROL/ft')
+[  4118s] ('penalty_late', 7, 'CONTROL/ft')
+[  4120s] ('penalty_late', 7, 'T1.0/ft')
+[  4274s] ('none', 6, 'T1.0/ft')
+[  4346s] ('penalty', 6, 'T1.0/ft')
+[  4501s] ('none', 6, 'CONTROL/ft')
+[  4533s] ('penalty', 6, 'CONTROL/ft')
+[  4544s] ('penalty_late', 6, 'T1.0/ft')
+[  4652s] ('penalty_late', 6, 'CONTROL/ft')
+finished in 77.5 min
+
+== none
+ Q base exam 0.71 [0.64, 0.54, 0.46, 0.61, 0.76, 0.94, 0.88, 0.9] timeout 0.01 time 39.1s | in training: last 100 0.83
+   trained CONTROL/ft tested CONTROL finish 0.83 timeout 0.04 caught 0.13 time 48.1s
+   trained T1.0/ft    tested CONTROL finish 0.79 timeout 0.06 caught 0.14 time 48.8s
+   trained base       tested T1.0    finish 0.55 timeout 0.18 caught 0.27 time 34.4s
+   trained CONTROL/ft tested T1.0    finish 0.43 timeout 0.46 caught 0.11 time 33.9s
+   trained T1.0/ft    tested T1.0    finish 0.40 timeout 0.48 caught 0.13 time 33.5s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: -0.03 p=0.125
+ D base exam 0.61 [0.51, 0.6, 0.62, 0.55, 0.6, 0.7, 0.68, 0.66] timeout 0.00 time 38.0s | in training: last 100 0.72
+   trained CONTROL/ft tested CONTROL finish 0.57 timeout 0.00 caught 0.43 time 38.4s
+   trained T1.0/ft    tested CONTROL finish 0.60 timeout 0.00 caught 0.40 time 38.3s
+   trained base       tested T1.0    finish 0.50 timeout 0.10 caught 0.40 time 36.4s
+   trained CONTROL/ft tested T1.0    finish 0.46 timeout 0.11 caught 0.43 time 36.6s
+   trained T1.0/ft    tested T1.0    finish 0.47 timeout 0.13 caught 0.40 time 36.1s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: +0.01 p=0.711
+
+== penalty
+ Q base exam 0.67 [0.64, 0.75, 0.46, 0.61, 0.76, 0.94, 0.34, 0.9] timeout 0.00 time 38.7s | in training: last 100 0.83
+   trained CONTROL/ft tested CONTROL finish 0.62 timeout 0.02 caught 0.36 time 49.8s
+   trained T1.0/ft    tested CONTROL finish 0.39 timeout 0.06 caught 0.56 time 48.1s
+   trained base       tested T1.0    finish 0.57 timeout 0.15 caught 0.28 time 34.7s
+   trained CONTROL/ft tested T1.0    finish 0.43 timeout 0.43 caught 0.14 time 33.8s
+   trained T1.0/ft    tested T1.0    finish 0.37 timeout 0.27 caught 0.35 time 31.5s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: -0.06 p=0.188
+ D base exam 0.58 [0.51, 0.6, 0.62, 0.55, 0.6, 0.7, 0.42, 0.66] timeout 0.00 time 38.4s | in training: last 100 0.72
+   trained CONTROL/ft tested CONTROL finish 0.57 timeout 0.00 caught 0.43 time 38.4s
+   trained T1.0/ft    tested CONTROL finish 0.59 timeout 0.00 caught 0.41 time 38.9s
+   trained base       tested T1.0    finish 0.47 timeout 0.11 caught 0.42 time 36.6s
+   trained CONTROL/ft tested T1.0    finish 0.48 timeout 0.11 caught 0.41 time 36.6s
+   trained T1.0/ft    tested T1.0    finish 0.44 timeout 0.17 caught 0.40 time 36.2s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: -0.04 p=0.406
+
+== penalty_late
+ Q base exam 0.74 [0.64, 0.66, 0.46, 0.61, 0.76, 0.94, 0.98, 0.9] timeout 0.00 time 39.0s | in training: last 100 0.83
+   trained CONTROL/ft tested CONTROL finish 0.79 timeout 0.00 caught 0.20 time 47.1s
+   trained T1.0/ft    tested CONTROL finish 0.70 timeout 0.00 caught 0.29 time 45.3s
+   trained base       tested T1.0    finish 0.29 timeout 0.00 caught 0.71 time 34.1s
+   trained CONTROL/ft tested T1.0    finish 0.27 timeout 0.17 caught 0.55 time 31.9s
+   trained T1.0/ft    tested T1.0    finish 0.36 timeout 0.20 caught 0.43 time 33.0s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: +0.09 p=0.062
+ D base exam 0.60 [0.51, 0.6, 0.62, 0.55, 0.6, 0.7, 0.6, 0.66] timeout 0.00 time 37.8s | in training: last 100 0.71
+   trained CONTROL/ft tested CONTROL finish 0.55 timeout 0.00 caught 0.45 time 37.7s
+   trained T1.0/ft    tested CONTROL finish 0.53 timeout 0.01 caught 0.46 time 38.4s
+   trained base       tested T1.0    finish 0.25 timeout 0.00 caught 0.75 time 35.3s
+   trained CONTROL/ft tested T1.0    finish 0.23 timeout 0.08 caught 0.69 time 35.0s
+   trained T1.0/ft    tested T1.0    finish 0.38 timeout 0.15 caught 0.47 time 35.0s
+   KEY tested on T1.0, T1.0-trained minus CONTROL-trained: +0.15 p=0.008

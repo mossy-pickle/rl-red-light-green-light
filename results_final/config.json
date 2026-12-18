@@ -1,0 +1,318 @@
+{
+  "config": {
+    "physics": {
+      "field_length": 30.0,
+      "half_width": 8.0,
+      "agent_size": 1.0,
+      "n_agents": 10,
+      "spawn_half_span": 6.75,
+      "doll_y": 32.5,
+      "chicane": [],
+      "dt": 0.03333333333333333,
+      "gravity": -15.0,
+      "ground_z": 0.5,
+      "drag": 5.0,
+      "restitution": 0.5,
+      "walk_accel": 8.0,
+      "walk_top": 1.3,
+      "run_accel": 16.0,
+      "run_top": 2.6,
+      "strafe_accel": 8.0,
+      "strafe_top": 1.3,
+      "brake_slow": 0.5,
+      "brake_fast": 0.8,
+      "jump_speed": 5.0,
+      "green_mu0": 3.5,
+      "red_mu0": 2.75,
+      "green_halfwidth": 1.5,
+      "red_halfwidth": 1.25,
+      "mu_drift_sigma": 0.05,
+      "mu_clip": [
+        1.0,
+        6.0
+      ],
+      "duration_clip": [
+        0.5,
+        8.0
+      ],
+      "turn_time": 0.3,
+      "watch_yaw_deg": 90.0,
+      "move_tol": 0.3,
+      "proposal_move_tol": 0.1,
+      "yaw_noise_deg": 10.0,
+      "r_finish": 100.0,
+      "r_eliminated": -100.0,
+      "r_step": -0.1,
+      "r_cell": 1.0,
+      "progress": "path",
+      "r_timeout": -100.0,
+      "late_pace": 0.6987577639751553,
+      "matched_light": true,
+      "cause_window": 0.5
+    },
+    "agent": {
+      "alpha": 0.1,
+      "gamma": 0.98,
+      "n_plan": 10,
+      "q_init": -6.0,
+      "exploration": "obs_conditioned",
+      "explore_yaw_min": 120.0,
+      "act_every": 1,
+      "strafe_from_walk": true,
+      "eps_base": [
+        0.3,
+        0.02,
+        0.7
+      ],
+      "eps_ft": [
+        0.1,
+        0.02,
+        0.4
+      ],
+      "eps_scratch": [
+        0.3,
+        0.02,
+        0.7
+      ]
+    },
+    "protocol": {
+      "seeds": 0,
+      "episodes_base": 3000,
+      "episodes_ft": 3000,
+      "scripted_episodes": 100,
+      "tscript_episodes": 200,
+      "checkpoint_every": 100,
+      "exam_every": 250,
+      "exam_episodes": 20,
+      "recover_window": 25,
+      "recover_frac": 0.9,
+      "replay_seed": 0,
+      "replay_base": [
+        1,
+        25,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        3000
+      ],
+      "replay_ft": [
+        1,
+        2,
+        10,
+        25,
+        50,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        3000
+      ],
+      "replay_scratch": [
+        1,
+        100,
+        500,
+        1500,
+        3000
+      ]
+    }
+  },
+  "git_hash": "6b518adafda0467017be7dc68436461b10908acf",
+  "T_script": 42.93333333333333,
+  "scripted_threshold": 150,
+  "calibrated_in": "results/config.json",
+  "maps": [
+    "CONTROL",
+    "T1.0",
+    "T1.5",
+    "ICE-mid-0.6",
+    "ICE-mid",
+    "HIDDEN-ICE-0.6",
+    "HIDDEN-ICE-0.9",
+    "BRIDGE-wide",
+    "BRIDGE"
+  ],
+  "modes": [
+    "ft",
+    "forget",
+    "scratch"
+  ],
+  "variants": {
+    "base": {
+      "name": "base",
+      "kind": "base",
+      "time_mult": 2.0,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "CONTROL": {
+      "name": "CONTROL",
+      "kind": "control",
+      "time_mult": 2.0,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "T1.0": {
+      "name": "T1.0",
+      "kind": "reward",
+      "time_mult": 1.0,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "T1.5": {
+      "name": "T1.5",
+      "kind": "reward",
+      "time_mult": 1.5,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "ICE-mid-0.6": {
+      "name": "ICE-mid-0.6",
+      "kind": "dynamics",
+      "time_mult": 2.0,
+      "ice_band": [
+        12.0,
+        18.0
+      ],
+      "ice_drag": 1.0,
+      "ice_brake": 0.6,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "ICE-mid": {
+      "name": "ICE-mid",
+      "kind": "dynamics",
+      "time_mult": 2.0,
+      "ice_band": [
+        12.0,
+        18.0
+      ],
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "HIDDEN-ICE-0.6": {
+      "name": "HIDDEN-ICE-0.6",
+      "kind": "dynamics",
+      "time_mult": 2.0,
+      "ice_band": [
+        12.0,
+        18.0
+      ],
+      "ice_drag": 1.0,
+      "ice_brake": 0.6,
+      "ice_hidden": true,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "HIDDEN-ICE-0.9": {
+      "name": "HIDDEN-ICE-0.9",
+      "kind": "dynamics",
+      "time_mult": 2.0,
+      "ice_band": [
+        12.0,
+        18.0
+      ],
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": true,
+      "bridge": false,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    },
+    "BRIDGE-wide": {
+      "name": "BRIDGE-wide",
+      "kind": "geometry",
+      "time_mult": 2.0,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": true,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 4.5
+    },
+    "BRIDGE": {
+      "name": "BRIDGE",
+      "kind": "geometry",
+      "time_mult": 2.0,
+      "ice_band": null,
+      "ice_drag": 1.0,
+      "ice_brake": 0.9,
+      "ice_hidden": false,
+      "bridge": true,
+      "bridge_y": [
+        14.0,
+        16.0
+      ],
+      "bridge_gap_half": 1.5
+    }
+  },
+  "time_limits": {
+    "base": 85.86666666666666,
+    "CONTROL": 85.86666666666666,
+    "T1.0": 42.93333333333333,
+    "T1.5": 64.39999999999999,
+    "ICE-mid-0.6": 85.86666666666666,
+    "ICE-mid": 85.86666666666666,
+    "HIDDEN-ICE-0.6": 85.86666666666666,
+    "HIDDEN-ICE-0.9": 85.86666666666666,
+    "BRIDGE-wide": 85.86666666666666,
+    "BRIDGE": 85.86666666666666
+  }
+}

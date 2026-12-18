@@ -29,8 +29,8 @@ from .physics import (Bodies, MOVING_ACTIONS, STILL, apply_action, collide_agent
 ACTIVE, FINISHED, ELIMINATED, TIMED_OUT = 0, 1, 2, 3
 STATUS_NAMES = ("active", "finished", "eliminated", "timeout")
 
-Obs = namedtuple("Obs", "x y vx vy yaw_obs since_moved surface mate_dx mate_dy gap_dx",
-                 defaults=(0.0,))
+Obs = namedtuple("Obs", "x y vx vy yaw_obs since_moved surface mate_dx mate_dy gap_dx late",
+                 defaults=(0.0, 0))
 GAP_LOOKAHEAD = 8.0     # metres: the next wall band counts once it is this close
 StepResult = namedtuple("StepResult", "obs rewards terminal events done")
 
@@ -52,13 +52,15 @@ class NormalStream:
 
 class RLGLEnv:
     def __init__(self, phys, variant, max_time, env_seed, obs_seeds,
-                 drift=True, elim_tol=None):
+                 drift=True, elim_tol=None, schedule=None, light_start=0):
         """
         phys, variant : config.PhysicsConfig, config.Variant
         max_time      : episode time limit in seconds
         env_seed      : seed for the env RNG (light durations and drift)
         obs_seeds     : one seed per agent for its private yaw noise
         drift         : per-episode random walk on light means (off for T_script)
+        schedule      : doll.LightSchedule; episode e (from 0) then uses its light
+                        number light_start + e, and drift / env_seed are unused
         elim_tol      : override of the stillness threshold (handoff 7, fallback 2)
         """
         self.p = phys
@@ -73,6 +75,7 @@ class RLGLEnv:
         self.rng = np.random.default_rng(env_seed)
         self.noise = [NormalStream(np.random.default_rng([s, 1])) for s in obs_seeds]
         self.doll = Doll(phys, self.rng)
+        self.schedule, self.light_start = schedule, light_start
         self.rects = wall_rects(phys, variant)
         self._margin = 0.5 * phys.agent_size
         self._bands = openings(self.rects, phys.half_width, self._margin)
@@ -103,7 +106,11 @@ class RLGLEnv:
 
     def reset(self):
         p = self.p
-        if self.drift and self.episode > 0:
+        if self.schedule is not None:
+            k = self.light_start + self.episode
+            self.doll.mu_green, self.doll.mu_red = self.schedule.means(k)
+            self.doll.rng = self.schedule.durations_rng(k)
+        elif self.drift and self.episode > 0:
             self.doll.drift_means()
         self.episode += 1
         self.doll.reset()
@@ -187,6 +194,9 @@ class RLGLEnv:
                     self.status[i] = TIMED_OUT
                     self.cause[i] = "timeout"
                     events[i] = "timeout"          # truncation: terminal stays False
+                    if p.r_timeout:                # optional: running out of time is a loss
+                        rewards[i] += p.r_timeout
+                        terminal[i] = True
         self.done = all(s != ACTIVE for s in self.status)
 
         # 7: observations (inactive agents get None, except at truncation where
@@ -195,6 +205,11 @@ class RLGLEnv:
         if self.recorder is not None:
             self.recorder.record(self, actions, events, contacts)
         return StepResult(self.last_obs, rewards, terminal, events, self.done)
+
+    def late(self, i):
+        """1 if the agent must now average more than late_pace to finish in time."""
+        left = (self.max_steps - self.t) * self.p.dt
+        return int(self.p.field_length - self.b.y[i] > self.p.late_pace * left + 1e-9)
 
     def _cause(self, i, t):
         if t - self.last_move[i] <= self.window:
@@ -222,7 +237,8 @@ class RLGLEnv:
                     if best is None or d < best:
                         best, mdx, mdy = d, dx, dy
             obs[i] = Obs(b.x[i], b.y[i], b.vx[i], b.vy[i], yaw, since,
-                         1 if on_ice(self.variant, b.y[i]) else 0, mdx, mdy, self.gap_dx(i))
+                         1 if on_ice(self.variant, b.y[i]) and not self.variant.ice_hidden else 0,
+                         mdx, mdy, self.gap_dx(i), self.late(i) if p.late_pace else 0)
         return obs
 
     # -------------------------------------------------------------- helpers

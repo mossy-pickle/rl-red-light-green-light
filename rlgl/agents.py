@@ -63,7 +63,7 @@ def discretize(o):
     ab = 5 if ab > 5 else ab
     tb = bisect_right(SINCE_EDGES, o.since_moved)
     return ((((yb * X_BINS + xb) * VY_BINS + vb) * YAW_BINS + ab) * SINCE_BINS + tb) \
-        * SURF_BINS + o.surface
+        * SURF_BINS + o.surface + (N_STATES if o.late else 0)
 
 
 def unflatten(s):
@@ -75,13 +75,13 @@ class QAgent:
     kind = "q"
 
     def __init__(self, seed, alpha=0.1, gamma=0.98, exploration="uniform",
-                 explore_yaw_min=120.0, actions=BASE_ACTIONS, q_init=0.0):
+                 explore_yaw_min=120.0, actions=BASE_ACTIONS, q_init=0.0, layers=1):
         self.seed = seed
         self.rng = random.Random(seed)
         self.alpha, self.gamma = alpha, gamma
         self.exploration = exploration
         self.explore_yaw_min = explore_yaw_min
-        self.Q = [[float(q_init)] * N_LEARNER_ACTIONS for _ in range(N_STATES)]
+        self.Q = [[float(q_init)] * N_LEARNER_ACTIONS for _ in range(N_STATES * layers)]
         self.set_actions(actions)
 
     def set_actions(self, actions):
@@ -126,10 +126,11 @@ class QAgent:
 
     # ---- persistence
     def q_array(self):
-        return np.asarray(self.Q, dtype=np.float64).reshape(STATE_SHAPE + (N_LEARNER_ACTIONS,))
+        lead = () if len(self.Q) == N_STATES else (-1,)        # extra layer: the "late" bit
+        return np.asarray(self.Q, dtype=np.float64).reshape(lead + STATE_SHAPE + (N_LEARNER_ACTIONS,))
 
     def load_q(self, arr):
-        arr = np.asarray(arr, dtype=np.float64).reshape(N_STATES, N_LEARNER_ACTIONS)
+        arr = np.asarray(arr, dtype=np.float64).reshape(len(self.Q), N_LEARNER_ACTIONS)
         self.Q = arr.tolist()
 
 
@@ -263,11 +264,11 @@ class ScriptedAgent:
         return WALK
 
 
-def make_learner(kind, seed, agent_cfg, actions=BASE_ACTIONS):
+def make_learner(kind, seed, agent_cfg, actions=BASE_ACTIONS, layers=1):
     kw = dict(alpha=agent_cfg.alpha, gamma=agent_cfg.gamma,
               exploration=agent_cfg.exploration,
               explore_yaw_min=agent_cfg.explore_yaw_min, actions=actions,
-              q_init=agent_cfg.q_init)
+              q_init=agent_cfg.q_init, layers=layers)
     if kind == "q":
         return QAgent(seed, **kw)
     if kind == "dyna":

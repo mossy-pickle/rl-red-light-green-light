@@ -1,12 +1,12 @@
 """Pull a visualization of a specific run: one episode clip, or a training timelapse.
 
-Recorded replays live under results/seed<S>/... (only the replay seed, 0 by default,
-records them; see ProtocolConfig.replay_* for which episodes):
+Recorded replays live under results_final/seed<S>/... (the final grid, the default) or
+results/seed<S>/... (the first grid: pass --results results). Only seed 0 records them:
 
-    base:        results/seed0/base/replays/ep0001.npz ... ep0800.npz
-    fine-tune:   results/seed0/<VARIANT>/ft/replays/ep0001.npz ... ep0400.npz
-    scratch:     results/seed0/<VARIANT>/scratch/replays/ep0001.npz, ep0100, ep0400
-    scripted:    results/seed0/<VARIANT>/scripted_ep0001.npz
+    base:        seed0/base/replays/ep0001.npz ... ep3000.npz   (first grid: ... ep0800)
+    fine-tune:   seed0/<VARIANT>/ft/replays/ep0001.npz ... ep3000.npz
+    scratch:     seed0/<VARIANT>/scratch/replays/ep0001.npz ... ep3000.npz
+    scripted:    seed0/<VARIANT>/scripted_ep0001.npz
 
 Examples
     # what is there to render?
@@ -17,14 +17,14 @@ Examples
     python -m cinema.render_run clip --variant ICE-mid --mode ft --episode 1 --audio
 
     # just the interesting part, slow motion on every elimination, as a GIF too
-    python -m cinema.render_run clip --variant ICE+BRIDGE --mode ft --episode 10 \\
+    python -m cinema.render_run clip --variant HIDDEN-ICE-0.9 --mode ft --episode 10 \\
         --start 14 --end 20 --slowmo-kills --gif
 
     # 4x timelapse of a whole episode from a fixed overhead camera, no HUD
-    python -m cinema.render_run clip --variant base --episode 800 --speed 4 --cam overhead --no-hud
+    python -m cinema.render_run clip --variant base --episode 3000 --speed 4 --cam overhead --no-hud
 
     # training timelapse: the same run at several episodes, back to back
-    python -m cinema.render_run timelapse --variant base --episodes 1,100,400,600,800 --speed 3
+    python -m cinema.render_run timelapse --variant base --episodes 1,100,500,1000,3000 --speed 3
     python -m cinema.render_run timelapse --variant BRIDGE --mode ft --max-seconds 12
 
     # a fresh greedy episode from the saved Q-tables (any seed, no recording needed)
@@ -51,7 +51,7 @@ from .video import VideoWriter, mux, to_gif
 from .world import register_meshes
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RESULTS = os.path.join(ROOT, "results")
+RESULTS = os.path.join(ROOT, "results_final")      # the final grid; --results results = first grid
 CAMS = ("simple", "auto", "wide", "corner", "corner_r", "broadcast", "overhead", "orbit", "doll_face", "doll_shoulder", "low_start",
         "zone", "zone2", "side", "chase")
 MODES = ("ft", "scratch", "scripted", "greedy")

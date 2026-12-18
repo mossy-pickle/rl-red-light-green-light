@@ -18,30 +18,63 @@ import numpy as np
 from .agents import (BASE_ACTIONS, BRIDGE_ACTIONS, ScriptedAgent, discretize,
                      make_learner)
 from .config import EpsSchedule, agent_seed, env_seed
+from .doll import LightSchedule
 from .env import ELIMINATED, FINISHED, TIMED_OUT, RLGLEnv
 from .physics import STILL, STRAFE_L, STRAFE_R, WALK
 from .replay import Recorder
 
 TEAMS = ("blue", "orange")            # team 0 = Q-learning, team 1 = Dyna-Q
 TEAM_KIND = ("q", "dyna")
+EXAM_SEED = 900_001                   # every exam of every run uses the same light
 LOG_COLUMNS = ("episode", "eps", "mu_green", "mu_red", "team", "finish_rate",
                "mean_return", "elim_moved_on_red", "elim_bumped", "elim_timeout",
                "mean_finish_time", "model_error")
 
 
-def make_env(cfg, variant, t_script, seed, tag, drift=True, elim_tol=None, max_time=None):
+def make_env(cfg, variant, t_script, seed, tag, drift=True, elim_tol=None, max_time=None,
+             light_start=0):
     phys = cfg.physics
     if max_time is None:
         max_time = variant.time_mult * t_script
     obs_seeds = [agent_seed(seed, i) for i in range(phys.n_agents)]
     return RLGLEnv(phys, variant, max_time, env_seed(seed, tag), obs_seeds,
-                   drift=drift, elim_tol=elim_tol)
+                   drift=drift, elim_tol=elim_tol, light_start=light_start,
+                   schedule=LightSchedule(phys, [int(seed), 8_000_009]) if phys.matched_light and drift else None)
+
+
+def exam(cfg, variant, t_script, agents):
+    """Test frozen tables: no learning, no exploration, no drift, and the same light
+    and yaw noise in every exam of every run. Returns one dict per team. Training is
+    not affected (agent RNGs are restored)."""
+    rng = [a.rng.getstate() if hasattr(a, "rng") else None for a in agents]
+    env = make_env(cfg, variant, t_script, EXAM_SEED, "exam", drift=False)
+    env.schedule = LightSchedule(cfg.physics, [EXAM_SEED], drift=False)
+    n, per = cfg.protocol.exam_episodes, [[], []]
+    for _ in range(n):
+        run_episode(env, agents, 0.0, learn=False, act_every=cfg.agent.act_every)
+        for i in range(env.n):
+            per[env.team[i]].append((i, env.status[i], env.cause[i], env.finish_time[i]))
+    for a, r in zip(agents, rng):
+        if r is not None:
+            a.rng.setstate(r)
+    out = []
+    for t, rows in enumerate(per):
+        k = len(rows)
+        ft = [x[3] for x in rows if x[1] == FINISHED]
+        outer = [x for x in rows if x[0] in (0, 1, env.n - 2, env.n - 1)]
+        out.append(dict(team=TEAMS[t], finish_rate=len(ft) / k,
+                        timeout=sum(x[1] == TIMED_OUT for x in rows) / k,
+                        caught=sum(x[1] == ELIMINATED for x in rows) / k,
+                        outer_finish=sum(x[1] == FINISHED for x in outer) / len(outer),
+                        mean_finish_time=float(np.mean(ft)) if ft else float("nan")))
+    return out
 
 
 def make_team_agents(cfg, seed, variant):
     strafe = bool(cfg.physics.chicane) or variant.strafe_enabled
     actions = BRIDGE_ACTIONS if strafe else BASE_ACTIONS
-    return [make_learner(TEAM_KIND[i % 2], agent_seed(seed, i), cfg.agent, actions)
+    layers = 2 if cfg.physics.late_pace else 1
+    return [make_learner(TEAM_KIND[i % 2], agent_seed(seed, i), cfg.agent, actions, layers)
             for i in range(cfg.physics.n_agents)]
 
 
@@ -116,9 +149,9 @@ def team_rows(env, ep, eps, returns, errs, teams=(0, 1), team_names=TEAMS):
     return rows
 
 
-def write_log(path, rows):
+def write_log(path, rows, columns=LOG_COLUMNS):
     with open(path, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=LOG_COLUMNS)
+        w = csv.DictWriter(f, fieldnames=columns)
         w.writeheader()
         w.writerows(rows)
 
@@ -160,8 +193,11 @@ def load_tables(agents, src_dir, with_model=True):
 # ------------------------------------------------------------------- a phase
 def train_phase(cfg, variant, t_script, seed, out_dir, n_episodes, eps_sched,
                 init_from=None, tag=None, replay_eps=(), label="", elim_tol=None,
-                verbose=False):
-    """Run one training phase. Resumable. Returns the list of log rows."""
+                verbose=False, keep_model=True, light_start=0):
+    """Run one training phase. Resumable. Returns the list of log rows.
+
+    keep_model=False loads the Q-tables but starts Dyna-Q with an empty model.
+    light_start is the first light number of this phase (matched_light only)."""
     os.makedirs(out_dir, exist_ok=True)
     log_path = os.path.join(out_dir, "log.csv")
     if os.path.exists(log_path):
@@ -170,19 +206,27 @@ def train_phase(cfg, variant, t_script, seed, out_dir, n_episodes, eps_sched,
     sched = EpsSchedule(*eps_sched, n_episodes)
     if os.path.exists(ckpt):
         with open(ckpt, "rb") as f:
-            start, env, agents, rows = pickle.load(f)
+            start, env, agents, rows, exams = pickle.load(f)
     else:
-        env = make_env(cfg, variant, t_script, seed, tag or variant.name, elim_tol=elim_tol)
+        env = make_env(cfg, variant, t_script, seed, tag or variant.name, elim_tol=elim_tol,
+                       light_start=light_start)
         agents = make_team_agents(cfg, seed, variant)
         if init_from is not None:
-            load_tables(agents, init_from)
+            load_tables(agents, init_from, with_model=keep_model)
             if cfg.agent.strafe_from_walk and variant.strafe_enabled:
                 for a in agents:
                     for row in a.Q:
                         row[STRAFE_L] = row[STRAFE_R] = row[WALK]
-        start, rows = 0, []
+        start, rows, exams = 0, [], []
     replay_dir = os.path.join(out_dir, "replays")
     t0 = time.time()
+    every = cfg.protocol.exam_every
+
+    def take_exam(ep):
+        exams.extend(dict(episode=ep, **r) for r in exam(cfg, variant, t_script, agents))
+
+    if every and start == 0:
+        take_exam(0)
     for ep in range(start, n_episodes):
         eps = sched(ep)
         if (ep + 1) in replay_eps:
@@ -194,6 +238,8 @@ def train_phase(cfg, variant, t_script, seed, out_dir, n_episodes, eps_sched,
             env.recorder.save(os.path.join(replay_dir, f"ep{ep + 1:04d}.npz"))
             env.recorder = None
         rows.extend(team_rows(env, ep + 1, eps, returns, errs))
+        if every and (ep + 1) % every == 0:
+            take_exam(ep + 1)
         if verbose and (ep + 1) % 25 == 0:
             fr = [r["finish_rate"] for r in rows[-50:]]
             print(f"  [{label}] ep {ep + 1}/{n_episodes} eps={eps:.3f} "
@@ -201,9 +247,11 @@ def train_phase(cfg, variant, t_script, seed, out_dir, n_episodes, eps_sched,
         if (ep + 1) % cfg.protocol.checkpoint_every == 0 and ep + 1 < n_episodes:
             save_tables(agents, out_dir)
             with open(ckpt + ".tmp", "wb") as f:
-                pickle.dump((ep + 1, env, agents, rows), f, protocol=pickle.HIGHEST_PROTOCOL)
+                pickle.dump((ep + 1, env, agents, rows, exams), f, protocol=pickle.HIGHEST_PROTOCOL)
             os.replace(ckpt + ".tmp", ckpt)
     save_tables(agents, out_dir)
+    if exams:
+        write_log(os.path.join(out_dir, "exam.csv"), exams, tuple(exams[0]))
     write_log(log_path, rows)
     if os.path.exists(ckpt):
         os.remove(ckpt)
@@ -212,10 +260,11 @@ def train_phase(cfg, variant, t_script, seed, out_dir, n_episodes, eps_sched,
 
 # ------------------------------------------------------------------ scripted
 def run_scripted(cfg, variant, t_script, seed, n_episodes, threshold, tag,
-                 drift=True, max_time=None, replay_path=None):
+                 drift=True, max_time=None, replay_path=None, light_start=0):
     """All 10 agents scripted. Returns one row per episode (team='scripted')
     plus the list of every finisher's finish time."""
-    env = make_env(cfg, variant, t_script, seed, tag, drift=drift, max_time=max_time)
+    env = make_env(cfg, variant, t_script, seed, tag, drift=drift, max_time=max_time,
+                   light_start=light_start)
     agents = [ScriptedAgent(threshold, walls=env.rects, half_width=cfg.physics.half_width,
                             size=cfg.physics.agent_size) for _ in range(env.n)]
     rows, finish_times = [], []

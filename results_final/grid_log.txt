@@ -1,0 +1,1112 @@
+T_script = 42.93s, 30 seeds x 9 maps x 3 modes, 3000 episodes, out results_final
+[ 0.00 h] 1/1110 seed0 scripted ICE-mid
+[ 0.00 h] 2/1110 seed0 scripted HIDDEN-ICE-0.9
+[ 0.00 h] 3/1110 seed0 scripted HIDDEN-ICE-0.6
+[ 0.00 h] 4/1110 seed0 scripted ICE-mid-0.6
+[ 0.00 h] 5/1110 seed0 scripted CONTROL
+[ 0.00 h] 6/1110 seed0 scripted T1.0
+[ 0.00 h] 7/1110 seed0 scripted T1.5
+[ 0.00 h] 8/1110 seed0 scripted BRIDGE-wide
+[ 0.00 h] 9/1110 seed0 scripted BRIDGE
+[ 0.09 h] 10/1110 seed0 scratch ICE-mid
+[ 0.09 h] 11/1110 seed0 scratch HIDDEN-ICE-0.9
+[ 0.12 h] 12/1110 seed0 scratch ICE-mid-0.6
+[ 0.12 h] 13/1110 seed0 scratch HIDDEN-ICE-0.6
+[ 0.12 h] 14/1110 seed1 scripted CONTROL
+[ 0.12 h] 15/1110 seed1 scripted T1.0
+[ 0.12 h] 16/1110 seed1 scripted ICE-mid-0.6
+[ 0.12 h] 17/1110 seed1 scripted T1.5
+[ 0.12 h] 18/1110 seed1 scripted ICE-mid
+[ 0.12 h] 19/1110 seed1 scripted HIDDEN-ICE-0.6
+[ 0.12 h] 20/1110 seed1 scripted HIDDEN-ICE-0.9
+[ 0.12 h] 21/1110 seed0 scratch T1.0
+[ 0.13 h] 22/1110 seed1 scripted BRIDGE-wide
+[ 0.13 h] 23/1110 seed1 scripted BRIDGE
+[ 0.13 h] 24/1110 seed0 scratch T1.5
+[ 0.13 h] 25/1110 seed0 scratch CONTROL
+[ 0.15 h] 26/1110 seed0 base 
+[ 0.16 h] 27/1110 seed0 scratch BRIDGE-wide
+[ 0.22 h] 28/1110 seed1 scratch ICE-mid
+[ 0.24 h] 29/1110 seed1 base 
+[ 0.25 h] 30/1110 seed1 scratch ICE-mid-0.6
+[ 0.25 h] 31/1110 seed1 scratch CONTROL
+[ 0.26 h] 32/1110 seed1 scratch T1.5
+[ 0.26 h] 33/1110 seed1 scratch T1.0
+[ 0.27 h] 34/1110 seed0 scratch BRIDGE
+[ 0.30 h] 35/1110 seed0 ft CONTROL
+[ 0.30 h] 36/1110 seed0 forget CONTROL
+[ 0.37 h] 37/1110 seed0 ft T1.0
+[ 0.38 h] 38/1110 seed0 ft ICE-mid
+[ 0.38 h] 39/1110 seed0 forget T1.0
+[ 0.39 h] 40/1110 seed0 ft ICE-mid-0.6
+[ 0.40 h] 41/1110 seed0 ft T1.5
+[ 0.40 h] 42/1110 seed0 forget ICE-mid-0.6
+[ 0.40 h] 43/1110 seed0 forget ICE-mid
+[ 0.40 h] 44/1110 seed0 forget T1.5
+[ 0.44 h] 45/1110 seed0 ft HIDDEN-ICE-0.6
+[ 0.48 h] 46/1110 seed0 ft HIDDEN-ICE-0.9
+[ 0.49 h] 47/1110 seed0 forget HIDDEN-ICE-0.9
+[ 0.50 h] 48/1110 seed0 forget HIDDEN-ICE-0.6
+[ 0.53 h] 49/1110 seed1 ft CONTROL
+[ 0.58 h] 50/1110 seed1 forget CONTROL
+[ 0.58 h] 51/1110 seed0 forget BRIDGE-wide
+[ 0.59 h] 52/1110 seed0 ft BRIDGE-wide
+[ 0.61 h] 53/1110 seed0 forget BRIDGE
+[ 0.61 h] 54/1110 seed1 ft T1.0
+[ 0.63 h] 55/1110 seed1 ft T1.5
+[ 0.63 h] 56/1110 seed0 ft BRIDGE
+[ 0.63 h] 57/1110 seed1 forget T1.0
+[ 0.68 h] 58/1110 seed1 forget T1.5
+[ 0.70 h] 59/1110 seed1 ft ICE-mid
+[ 0.71 h] 60/1110 seed1 ft ICE-mid-0.6
+[ 0.72 h] 61/1110 seed1 forget ICE-mid-0.6
+[ 0.72 h] 62/1110 seed1 forget ICE-mid
+[ 0.73 h] 63/1110 seed1 ft HIDDEN-ICE-0.9
+[ 0.74 h] 64/1110 seed1 ft HIDDEN-ICE-0.6
+[ 0.75 h] 65/1110 seed1 scratch HIDDEN-ICE-0.6
+[ 0.77 h] 66/1110 seed1 forget HIDDEN-ICE-0.6
+[ 0.79 h] 67/1110 seed1 scratch HIDDEN-ICE-0.9
+[ 0.79 h] 68/1110 seed1 forget HIDDEN-ICE-0.9
+[ 0.80 h] 69/1110 seed2 scripted CONTROL
+[ 0.80 h] 70/1110 seed2 scripted T1.0
+[ 0.80 h] 71/1110 seed2 scripted T1.5
+[ 0.80 h] 72/1110 seed2 scripted ICE-mid-0.6
+[ 0.80 h] 73/1110 seed2 scripted ICE-mid
+[ 0.80 h] 74/1110 seed2 scripted HIDDEN-ICE-0.9
+[ 0.80 h] 75/1110 seed2 scripted HIDDEN-ICE-0.6
+[ 0.80 h] 76/1110 seed2 scripted BRIDGE-wide
+[ 0.80 h] 77/1110 seed2 scripted BRIDGE
+[ 0.89 h] 78/1110 seed1 scratch BRIDGE-wide
+[ 0.90 h] 79/1110 seed2 base 
+[ 0.91 h] 80/1110 seed1 ft BRIDGE-wide
+[ 0.92 h] 81/1110 seed1 forget BRIDGE-wide
+[ 0.93 h] 82/1110 seed2 scratch CONTROL
+[ 0.93 h] 83/1110 seed2 scratch T1.0
+[ 0.94 h] 84/1110 seed1 scratch BRIDGE
+[ 0.97 h] 85/1110 seed1 forget BRIDGE
+[ 0.97 h] 86/1110 seed1 ft BRIDGE
+[ 1.02 h] 87/1110 seed2 scratch T1.5
+[ 1.03 h] 88/1110 seed2 ft CONTROL
+[ 1.04 h] 89/1110 seed2 forget CONTROL
+[ 1.06 h] 90/1110 seed2 ft T1.0
+[ 1.06 h] 91/1110 seed2 forget T1.0
+[ 1.06 h] 92/1110 seed2 ft T1.5
+[ 1.07 h] 93/1110 seed2 forget T1.5
+[ 1.10 h] 94/1110 seed2 ft ICE-mid-0.6
+[ 1.11 h] 95/1110 seed2 forget ICE-mid-0.6
+[ 1.15 h] 96/1110 seed2 ft ICE-mid
+[ 1.15 h] 97/1110 seed2 scratch ICE-mid-0.6
+[ 1.16 h] 98/1110 seed2 forget ICE-mid
+[ 1.16 h] 99/1110 seed2 scratch ICE-mid
+[ 1.20 h] 100/1110 seed2 ft HIDDEN-ICE-0.6
+[ 1.20 h] 101/1110 seed2 forget HIDDEN-ICE-0.6
+[ 1.20 h] 102/1110 seed2 scratch HIDDEN-ICE-0.6
+[ 1.21 h] 103/1110 seed2 ft HIDDEN-ICE-0.9
+[ 1.22 h] 104/1110 seed2 forget HIDDEN-ICE-0.9
+[ 1.22 h] 105/1110 seed3 scripted CONTROL
+[ 1.22 h] 106/1110 seed3 scripted T1.0
+[ 1.22 h] 107/1110 seed3 scripted T1.5
+[ 1.22 h] 108/1110 seed3 scripted ICE-mid-0.6
+[ 1.22 h] 109/1110 seed3 scripted ICE-mid
+[ 1.23 h] 110/1110 seed3 scripted HIDDEN-ICE-0.6
+[ 1.23 h] 111/1110 seed3 scripted HIDDEN-ICE-0.9
+[ 1.23 h] 112/1110 seed3 scripted BRIDGE-wide
+[ 1.23 h] 113/1110 seed3 scripted BRIDGE
+[ 1.24 h] 114/1110 seed2 scratch HIDDEN-ICE-0.9
+[ 1.33 h] 115/1110 seed2 scratch BRIDGE-wide
+[ 1.35 h] 116/1110 seed2 ft BRIDGE-wide
+[ 1.35 h] 117/1110 seed2 forget BRIDGE-wide
+[ 1.36 h] 118/1110 seed3 base 
+[ 1.39 h] 119/1110 seed3 scratch T1.0
+[ 1.40 h] 120/1110 seed2 scratch BRIDGE
+[ 1.43 h] 121/1110 seed2 forget BRIDGE
+[ 1.46 h] 122/1110 seed2 ft BRIDGE
+[ 1.47 h] 123/1110 seed3 scratch CONTROL
+[ 1.53 h] 124/1110 seed3 scratch T1.5
+[ 1.54 h] 125/1110 seed3 scratch ICE-mid
+[ 1.56 h] 126/1110 seed3 ft T1.0
+[ 1.57 h] 127/1110 seed3 scratch ICE-mid-0.6
+[ 1.60 h] 128/1110 seed3 forget T1.0
+[ 1.61 h] 129/1110 seed3 ft CONTROL
+[ 1.65 h] 130/1110 seed3 forget CONTROL
+[ 1.68 h] 131/1110 seed3 ft T1.5
+[ 1.70 h] 132/1110 seed3 forget T1.5
+[ 1.76 h] 133/1110 seed3 ft ICE-mid
+[ 1.77 h] 134/1110 seed3 ft ICE-mid-0.6
+[ 1.77 h] 135/1110 seed3 forget ICE-mid
+[ 1.79 h] 136/1110 seed3 forget ICE-mid-0.6
+[ 1.83 h] 137/1110 seed3 ft HIDDEN-ICE-0.6
+[ 1.86 h] 138/1110 seed3 forget HIDDEN-ICE-0.6
+[ 1.87 h] 139/1110 seed3 ft HIDDEN-ICE-0.9
+[ 1.87 h] 140/1110 seed3 scratch HIDDEN-ICE-0.6
+[ 1.91 h] 141/1110 seed3 forget HIDDEN-ICE-0.9
+[ 1.91 h] 142/1110 seed4 scripted CONTROL
+[ 1.91 h] 143/1110 seed4 scripted T1.0
+[ 1.91 h] 144/1110 seed4 scripted T1.5
+[ 1.91 h] 145/1110 seed4 scripted ICE-mid-0.6
+[ 1.91 h] 146/1110 seed4 scripted ICE-mid
+[ 1.91 h] 147/1110 seed4 scripted HIDDEN-ICE-0.6
+[ 1.92 h] 148/1110 seed4 scripted HIDDEN-ICE-0.9
+[ 1.92 h] 149/1110 seed4 scripted BRIDGE-wide
+[ 1.92 h] 150/1110 seed4 scripted BRIDGE
+[ 1.95 h] 151/1110 seed3 scratch HIDDEN-ICE-0.9
+[ 2.02 h] 152/1110 seed4 base 
+[ 2.02 h] 153/1110 seed3 scratch BRIDGE-wide
+[ 2.05 h] 154/1110 seed3 ft BRIDGE-wide
+[ 2.05 h] 155/1110 seed3 forget BRIDGE-wide
+[ 2.09 h] 156/1110 seed4 scratch T1.0
+[ 2.11 h] 157/1110 seed4 scratch CONTROL
+[ 2.11 h] 158/1110 seed3 scratch BRIDGE
+[ 2.14 h] 159/1110 seed3 ft BRIDGE
+[ 2.17 h] 160/1110 seed3 forget BRIDGE
+[ 2.23 h] 161/1110 seed4 ft CONTROL
+[ 2.25 h] 162/1110 seed4 ft T1.0
+[ 2.25 h] 163/1110 seed4 forget T1.0
+[ 2.25 h] 164/1110 seed4 forget CONTROL
+[ 2.33 h] 165/1110 seed4 ft T1.5
+[ 2.34 h] 166/1110 seed4 forget T1.5
+[ 2.35 h] 167/1110 seed4 scratch T1.5
+[ 2.35 h] 168/1110 seed4 ft ICE-mid-0.6
+[ 2.37 h] 169/1110 seed4 forget ICE-mid-0.6
+[ 2.38 h] 170/1110 seed4 scratch ICE-mid
+[ 2.39 h] 171/1110 seed4 ft ICE-mid
+[ 2.39 h] 172/1110 seed4 forget ICE-mid
+[ 2.42 h] 173/1110 seed4 scratch ICE-mid-0.6
+[ 2.48 h] 174/1110 seed4 ft HIDDEN-ICE-0.9
+[ 2.50 h] 175/1110 seed4 ft HIDDEN-ICE-0.6
+[ 2.50 h] 176/1110 seed4 forget HIDDEN-ICE-0.9
+[ 2.51 h] 177/1110 seed4 scratch HIDDEN-ICE-0.9
+[ 2.51 h] 178/1110 seed4 forget HIDDEN-ICE-0.6
+[ 2.51 h] 179/1110 seed5 scripted CONTROL
+[ 2.51 h] 180/1110 seed5 scripted T1.0
+[ 2.51 h] 181/1110 seed4 scratch HIDDEN-ICE-0.6
+[ 2.51 h] 182/1110 seed5 scripted T1.5
+[ 2.51 h] 183/1110 seed5 scripted ICE-mid
+[ 2.51 h] 184/1110 seed5 scripted ICE-mid-0.6
+[ 2.52 h] 185/1110 seed5 scripted HIDDEN-ICE-0.9
+[ 2.52 h] 186/1110 seed5 scripted HIDDEN-ICE-0.6
+[ 2.52 h] 187/1110 seed5 scripted BRIDGE-wide
+[ 2.52 h] 188/1110 seed5 scripted BRIDGE
+[ 2.62 h] 189/1110 seed4 scratch BRIDGE-wide
+[ 2.62 h] 190/1110 seed4 forget BRIDGE-wide
+[ 2.63 h] 191/1110 seed4 ft BRIDGE-wide
+[ 2.65 h] 192/1110 seed5 scratch CONTROL
+[ 2.66 h] 193/1110 seed5 scratch T1.0
+[ 2.66 h] 194/1110 seed5 base 
+[ 2.73 h] 195/1110 seed4 scratch BRIDGE
+[ 2.74 h] 196/1110 seed5 scratch ICE-mid
+[ 2.75 h] 197/1110 seed5 scratch ICE-mid-0.6
+[ 2.76 h] 198/1110 seed5 scratch T1.5
+[ 2.77 h] 199/1110 seed4 ft BRIDGE
+[ 2.77 h] 200/1110 seed5 scratch HIDDEN-ICE-0.9
+[ 2.77 h] 201/1110 seed4 forget BRIDGE
+[ 2.79 h] 202/1110 seed5 scratch HIDDEN-ICE-0.6
+[ 2.82 h] 203/1110 seed5 ft CONTROL
+[ 2.88 h] 204/1110 seed5 forget CONTROL
+[ 2.90 h] 205/1110 seed5 ft T1.0
+[ 2.90 h] 206/1110 seed5 ft ICE-mid
+[ 2.90 h] 207/1110 seed5 forget ICE-mid-0.6
+[ 2.90 h] 208/1110 seed5 forget T1.0
+[ 2.91 h] 209/1110 seed5 ft ICE-mid-0.6
+[ 2.91 h] 210/1110 seed5 forget T1.5
+[ 2.91 h] 211/1110 seed5 ft T1.5
+[ 2.93 h] 212/1110 seed5 forget ICE-mid
+[ 3.01 h] 213/1110 seed5 ft HIDDEN-ICE-0.9
+[ 3.01 h] 214/1110 seed5 forget HIDDEN-ICE-0.9
+[ 3.02 h] 215/1110 seed5 ft HIDDEN-ICE-0.6
+[ 3.02 h] 216/1110 seed6 scripted CONTROL
+[ 3.02 h] 217/1110 seed6 scripted T1.0
+[ 3.03 h] 218/1110 seed6 scripted T1.5
+[ 3.03 h] 219/1110 seed6 scripted ICE-mid-0.6
+[ 3.03 h] 220/1110 seed6 scripted ICE-mid
+[ 3.03 h] 221/1110 seed5 forget HIDDEN-ICE-0.6
+[ 3.04 h] 222/1110 seed6 scripted HIDDEN-ICE-0.6
+[ 3.04 h] 223/1110 seed6 scripted HIDDEN-ICE-0.9
+[ 3.04 h] 224/1110 seed6 scripted BRIDGE-wide
+[ 3.04 h] 225/1110 seed6 scripted BRIDGE
+[ 3.08 h] 226/1110 seed5 scratch BRIDGE-wide
+[ 3.11 h] 227/1110 seed5 forget BRIDGE-wide
+[ 3.12 h] 228/1110 seed5 ft BRIDGE-wide
+[ 3.16 h] 229/1110 seed5 forget BRIDGE
+[ 3.17 h] 230/1110 seed5 ft BRIDGE
+[ 3.18 h] 231/1110 seed6 base 
+[ 3.20 h] 232/1110 seed6 scratch T1.0
+[ 3.20 h] 233/1110 seed5 scratch BRIDGE
+[ 3.30 h] 234/1110 seed6 scratch T1.5
+[ 3.32 h] 235/1110 seed6 scratch CONTROL
+[ 3.37 h] 236/1110 seed6 scratch ICE-mid
+[ 3.37 h] 237/1110 seed6 ft T1.0
+[ 3.37 h] 238/1110 seed6 scratch ICE-mid-0.6
+[ 3.42 h] 239/1110 seed6 scratch HIDDEN-ICE-0.9
+[ 3.42 h] 240/1110 seed6 scratch HIDDEN-ICE-0.6
+[ 3.45 h] 241/1110 seed6 ft CONTROL
+[ 3.47 h] 242/1110 seed6 forget T1.0
+[ 3.54 h] 243/1110 seed6 forget CONTROL
+[ 3.56 h] 244/1110 seed6 ft T1.5
+[ 3.64 h] 245/1110 seed6 ft ICE-mid-0.6
+[ 3.64 h] 246/1110 seed6 forget T1.5
+[ 3.67 h] 247/1110 seed6 ft ICE-mid
+[ 3.70 h] 248/1110 seed6 forget ICE-mid-0.6
+[ 3.71 h] 249/1110 seed6 ft HIDDEN-ICE-0.6
+[ 3.72 h] 250/1110 seed6 forget ICE-mid
+[ 3.76 h] 251/1110 seed6 ft HIDDEN-ICE-0.9
+[ 3.80 h] 252/1110 seed6 forget HIDDEN-ICE-0.6
+[ 3.80 h] 253/1110 seed7 scripted CONTROL
+[ 3.81 h] 254/1110 seed7 scripted T1.0
+[ 3.81 h] 255/1110 seed7 scripted T1.5
+[ 3.81 h] 256/1110 seed7 scripted ICE-mid-0.6
+[ 3.81 h] 257/1110 seed7 scripted ICE-mid
+[ 3.81 h] 258/1110 seed7 scripted HIDDEN-ICE-0.6
+[ 3.81 h] 259/1110 seed7 scripted HIDDEN-ICE-0.9
+[ 3.81 h] 260/1110 seed7 scripted BRIDGE-wide
+[ 3.81 h] 261/1110 seed7 scripted BRIDGE
+[ 3.86 h] 262/1110 seed6 forget HIDDEN-ICE-0.9
+[ 3.90 h] 263/1110 seed7 base 
+[ 3.90 h] 264/1110 seed6 scratch BRIDGE-wide
+[ 3.91 h] 265/1110 seed6 ft BRIDGE-wide
+[ 3.94 h] 266/1110 seed6 forget BRIDGE-wide
+[ 3.96 h] 267/1110 seed7 scratch CONTROL
+[ 3.96 h] 268/1110 seed6 scratch BRIDGE
+[ 3.97 h] 269/1110 seed6 ft BRIDGE
+[ 4.00 h] 270/1110 seed6 forget BRIDGE
+[ 4.00 h] 271/1110 seed7 scratch T1.0
+[ 4.06 h] 272/1110 seed7 ft CONTROL
+[ 4.06 h] 273/1110 seed7 forget CONTROL
+[ 4.07 h] 274/1110 seed7 ft T1.0
+[ 4.09 h] 275/1110 seed7 forget T1.0
+[ 4.11 h] 276/1110 seed7 forget T1.5
+[ 4.12 h] 277/1110 seed7 ft T1.5
+[ 4.12 h] 278/1110 seed7 scratch T1.5
+[ 4.14 h] 279/1110 seed7 forget ICE-mid-0.6
+[ 4.14 h] 280/1110 seed7 ft ICE-mid-0.6
+[ 4.17 h] 281/1110 seed7 ft ICE-mid
+[ 4.18 h] 282/1110 seed7 forget ICE-mid
+[ 4.19 h] 283/1110 seed7 scratch ICE-mid-0.6
+[ 4.19 h] 284/1110 seed7 scratch ICE-mid
+[ 4.25 h] 285/1110 seed7 scratch HIDDEN-ICE-0.6
+[ 4.25 h] 286/1110 seed7 ft HIDDEN-ICE-0.9
+[ 4.25 h] 287/1110 seed7 forget HIDDEN-ICE-0.9
+[ 4.26 h] 288/1110 seed7 forget HIDDEN-ICE-0.6
+[ 4.26 h] 289/1110 seed7 ft HIDDEN-ICE-0.6
+[ 4.26 h] 290/1110 seed8 scripted CONTROL
+[ 4.27 h] 291/1110 seed7 scratch HIDDEN-ICE-0.9
+[ 4.27 h] 292/1110 seed8 scripted T1.0
+[ 4.27 h] 293/1110 seed8 scripted ICE-mid-0.6
+[ 4.27 h] 294/1110 seed8 scripted T1.5
+[ 4.27 h] 295/1110 seed8 scripted ICE-mid
+[ 4.27 h] 296/1110 seed8 scripted HIDDEN-ICE-0.6
+[ 4.27 h] 297/1110 seed8 scripted HIDDEN-ICE-0.9
+[ 4.27 h] 298/1110 seed8 scripted BRIDGE-wide
+[ 4.27 h] 299/1110 seed8 scripted BRIDGE
+[ 4.38 h] 300/1110 seed7 scratch BRIDGE-wide
+[ 4.41 h] 301/1110 seed7 forget BRIDGE-wide
+[ 4.42 h] 302/1110 seed7 ft BRIDGE-wide
+[ 4.43 h] 303/1110 seed8 base 
+[ 4.43 h] 304/1110 seed8 scratch T1.0
+[ 4.43 h] 305/1110 seed8 scratch CONTROL
+[ 4.47 h] 306/1110 seed7 scratch BRIDGE
+[ 4.51 h] 307/1110 seed7 forget BRIDGE
+[ 4.52 h] 308/1110 seed8 scratch ICE-mid
+[ 4.53 h] 309/1110 seed8 scratch T1.5
+[ 4.55 h] 310/1110 seed7 ft BRIDGE
+[ 4.55 h] 311/1110 seed8 scratch ICE-mid-0.6
+[ 4.58 h] 312/1110 seed8 ft CONTROL
+[ 4.59 h] 313/1110 seed8 ft T1.0
+[ 4.59 h] 314/1110 seed8 forget CONTROL
+[ 4.63 h] 315/1110 seed8 forget T1.0
+[ 4.66 h] 316/1110 seed8 ft T1.5
+[ 4.66 h] 317/1110 seed8 ft ICE-mid
+[ 4.67 h] 318/1110 seed8 ft ICE-mid-0.6
+[ 4.68 h] 319/1110 seed8 forget T1.5
+[ 4.69 h] 320/1110 seed8 forget ICE-mid-0.6
+[ 4.70 h] 321/1110 seed8 forget ICE-mid
+[ 4.73 h] 322/1110 seed8 ft HIDDEN-ICE-0.6
+[ 4.73 h] 323/1110 seed8 forget HIDDEN-ICE-0.6
+[ 4.77 h] 324/1110 seed8 scratch HIDDEN-ICE-0.6
+[ 4.77 h] 325/1110 seed8 ft HIDDEN-ICE-0.9
+[ 4.78 h] 326/1110 seed8 scratch HIDDEN-ICE-0.9
+[ 4.78 h] 327/1110 seed9 scripted CONTROL
+[ 4.78 h] 328/1110 seed8 forget HIDDEN-ICE-0.9
+[ 4.78 h] 329/1110 seed9 scripted T1.0
+[ 4.78 h] 330/1110 seed9 scripted T1.5
+[ 4.78 h] 331/1110 seed9 scripted ICE-mid
+[ 4.78 h] 332/1110 seed9 scripted ICE-mid-0.6
+[ 4.78 h] 333/1110 seed9 scripted HIDDEN-ICE-0.9
+[ 4.78 h] 334/1110 seed9 scripted HIDDEN-ICE-0.6
+[ 4.79 h] 335/1110 seed9 scripted BRIDGE-wide
+[ 4.79 h] 336/1110 seed9 scripted BRIDGE
+[ 4.87 h] 337/1110 seed8 scratch BRIDGE-wide
+[ 4.90 h] 338/1110 seed8 ft BRIDGE-wide
+[ 4.90 h] 339/1110 seed8 forget BRIDGE-wide
+[ 4.91 h] 340/1110 seed9 base 
+[ 4.95 h] 341/1110 seed9 scratch T1.0
+[ 4.95 h] 342/1110 seed9 scratch CONTROL
+[ 4.98 h] 343/1110 seed8 scratch BRIDGE
+[ 4.98 h] 344/1110 seed8 forget BRIDGE
+[ 5.00 h] 345/1110 seed8 ft BRIDGE
+[ 5.02 h] 346/1110 seed9 scratch ICE-mid
+[ 5.04 h] 347/1110 seed9 scratch T1.5
+[ 5.05 h] 348/1110 seed9 scratch ICE-mid-0.6
+[ 5.09 h] 349/1110 seed9 ft CONTROL
+[ 5.13 h] 350/1110 seed9 forget CONTROL
+[ 5.14 h] 351/1110 seed9 ft T1.0
+[ 5.16 h] 352/1110 seed9 forget T1.0
+[ 5.17 h] 353/1110 seed9 ft T1.5
+[ 5.19 h] 354/1110 seed9 forget T1.5
+[ 5.19 h] 355/1110 seed9 ft ICE-mid
+[ 5.20 h] 356/1110 seed9 ft ICE-mid-0.6
+[ 5.22 h] 357/1110 seed9 forget ICE-mid-0.6
+[ 5.23 h] 358/1110 seed9 forget ICE-mid
+[ 5.30 h] 359/1110 seed9 scratch HIDDEN-ICE-0.9
+[ 5.31 h] 360/1110 seed9 ft HIDDEN-ICE-0.9
+[ 5.31 h] 361/1110 seed9 ft HIDDEN-ICE-0.6
+[ 5.31 h] 362/1110 seed9 forget HIDDEN-ICE-0.6
+[ 5.31 h] 363/1110 seed9 forget HIDDEN-ICE-0.9
+[ 5.32 h] 364/1110 seed10 scripted CONTROL
+[ 5.32 h] 365/1110 seed9 scratch HIDDEN-ICE-0.6
+[ 5.32 h] 366/1110 seed10 scripted T1.0
+[ 5.32 h] 367/1110 seed10 scripted T1.5
+[ 5.32 h] 368/1110 seed10 scripted ICE-mid-0.6
+[ 5.32 h] 369/1110 seed10 scripted ICE-mid
+[ 5.32 h] 370/1110 seed10 scripted HIDDEN-ICE-0.9
+[ 5.32 h] 371/1110 seed10 scripted HIDDEN-ICE-0.6
+[ 5.33 h] 372/1110 seed10 scripted BRIDGE-wide
+[ 5.33 h] 373/1110 seed10 scripted BRIDGE
+[ 5.43 h] 374/1110 seed9 scratch BRIDGE-wide
+[ 5.45 h] 375/1110 seed9 ft BRIDGE-wide
+[ 5.46 h] 376/1110 seed9 forget BRIDGE-wide
+[ 5.48 h] 377/1110 seed10 scratch T1.0
+[ 5.54 h] 378/1110 seed10 base 
+[ 5.55 h] 379/1110 seed9 scratch BRIDGE
+[ 5.58 h] 380/1110 seed9 forget BRIDGE
+[ 5.58 h] 381/1110 seed10 scratch CONTROL
+[ 5.61 h] 382/1110 seed9 ft BRIDGE
+[ 5.64 h] 383/1110 seed10 scratch T1.5
+[ 5.66 h] 384/1110 seed10 scratch ICE-mid
+[ 5.68 h] 385/1110 seed10 scratch ICE-mid-0.6
+[ 5.72 h] 386/1110 seed10 scratch HIDDEN-ICE-0.6
+[ 5.76 h] 387/1110 seed10 forget T1.0
+[ 5.77 h] 388/1110 seed10 ft T1.0
+[ 5.84 h] 389/1110 seed10 forget CONTROL
+[ 5.85 h] 390/1110 seed10 ft CONTROL
+[ 5.88 h] 391/1110 seed10 ft T1.5
+[ 5.91 h] 392/1110 seed10 forget T1.5
+[ 5.94 h] 393/1110 seed10 forget ICE-mid-0.6
+[ 5.95 h] 394/1110 seed10 ft ICE-mid-0.6
+[ 5.95 h] 395/1110 seed10 ft ICE-mid
+[ 5.98 h] 396/1110 seed10 forget ICE-mid
+[ 6.06 h] 397/1110 seed10 ft HIDDEN-ICE-0.6
+[ 6.08 h] 398/1110 seed10 ft HIDDEN-ICE-0.9
+[ 6.10 h] 399/1110 seed10 scratch HIDDEN-ICE-0.9
+[ 6.11 h] 400/1110 seed10 forget HIDDEN-ICE-0.9
+[ 6.12 h] 401/1110 seed11 scripted CONTROL
+[ 6.12 h] 402/1110 seed11 scripted T1.0
+[ 6.12 h] 403/1110 seed11 scripted T1.5
+[ 6.12 h] 404/1110 seed11 scripted ICE-mid-0.6
+[ 6.13 h] 405/1110 seed11 scripted ICE-mid
+[ 6.13 h] 406/1110 seed11 scripted HIDDEN-ICE-0.6
+[ 6.13 h] 407/1110 seed11 scripted HIDDEN-ICE-0.9
+[ 6.13 h] 408/1110 seed10 forget HIDDEN-ICE-0.6
+[ 6.13 h] 409/1110 seed11 scripted BRIDGE-wide
+[ 6.13 h] 410/1110 seed11 scripted BRIDGE
+[ 6.21 h] 411/1110 seed10 scratch BRIDGE-wide
+[ 6.28 h] 412/1110 seed10 forget BRIDGE-wide
+[ 6.29 h] 413/1110 seed10 ft BRIDGE-wide
+[ 6.30 h] 414/1110 seed11 scratch T1.0
+[ 6.31 h] 415/1110 seed11 base 
+[ 6.33 h] 416/1110 seed11 scratch CONTROL
+[ 6.34 h] 417/1110 seed10 scratch BRIDGE
+[ 6.34 h] 418/1110 seed10 ft BRIDGE
+[ 6.39 h] 419/1110 seed10 forget BRIDGE
+[ 6.41 h] 420/1110 seed11 scratch T1.5
+[ 6.43 h] 421/1110 seed11 scratch ICE-mid
+[ 6.46 h] 422/1110 seed11 scratch ICE-mid-0.6
+[ 6.48 h] 423/1110 seed11 scratch HIDDEN-ICE-0.6
+[ 6.52 h] 424/1110 seed11 ft CONTROL
+[ 6.52 h] 425/1110 seed11 ft T1.0
+[ 6.53 h] 426/1110 seed11 forget T1.0
+[ 6.55 h] 427/1110 seed11 forget CONTROL
+[ 6.61 h] 428/1110 seed11 ft T1.5
+[ 6.63 h] 429/1110 seed11 ft ICE-mid-0.6
+[ 6.63 h] 430/1110 seed11 forget T1.5
+[ 6.64 h] 431/1110 seed11 ft ICE-mid
+[ 6.66 h] 432/1110 seed11 forget ICE-mid-0.6
+[ 6.68 h] 433/1110 seed11 forget ICE-mid
+[ 6.71 h] 434/1110 seed11 ft HIDDEN-ICE-0.9
+[ 6.73 h] 435/1110 seed11 ft HIDDEN-ICE-0.6
+[ 6.73 h] 436/1110 seed11 forget HIDDEN-ICE-0.6
+[ 6.76 h] 437/1110 seed11 scratch HIDDEN-ICE-0.9
+[ 6.77 h] 438/1110 seed12 scripted CONTROL
+[ 6.77 h] 439/1110 seed12 scripted T1.0
+[ 6.77 h] 440/1110 seed12 scripted T1.5
+[ 6.77 h] 441/1110 seed12 scripted ICE-mid-0.6
+[ 6.77 h] 442/1110 seed12 scripted ICE-mid
+[ 6.77 h] 443/1110 seed12 scripted HIDDEN-ICE-0.6
+[ 6.77 h] 444/1110 seed12 scripted HIDDEN-ICE-0.9
+[ 6.77 h] 445/1110 seed11 forget HIDDEN-ICE-0.9
+[ 6.78 h] 446/1110 seed12 scripted BRIDGE-wide
+[ 6.78 h] 447/1110 seed12 scripted BRIDGE
+[ 6.87 h] 448/1110 seed12 base 
+[ 6.88 h] 449/1110 seed11 scratch BRIDGE-wide
+[ 6.91 h] 450/1110 seed12 scratch T1.0
+[ 6.92 h] 451/1110 seed11 ft BRIDGE-wide
+[ 6.92 h] 452/1110 seed11 forget BRIDGE-wide
+[ 6.92 h] 453/1110 seed12 scratch CONTROL
+[ 6.97 h] 454/1110 seed11 scratch BRIDGE
+[ 7.01 h] 455/1110 seed11 ft BRIDGE
+[ 7.01 h] 456/1110 seed11 forget BRIDGE
+[ 7.02 h] 457/1110 seed12 ft CONTROL
+[ 7.04 h] 458/1110 seed12 forget CONTROL
+[ 7.05 h] 459/1110 seed12 ft T1.0
+[ 7.06 h] 460/1110 seed12 forget T1.0
+[ 7.07 h] 461/1110 seed12 ft T1.5
+[ 7.07 h] 462/1110 seed12 forget T1.5
+[ 7.11 h] 463/1110 seed12 scratch T1.5
+[ 7.16 h] 464/1110 seed12 ft ICE-mid-0.6
+[ 7.16 h] 465/1110 seed12 forget ICE-mid-0.6
+[ 7.16 h] 466/1110 seed12 ft ICE-mid
+[ 7.16 h] 467/1110 seed12 scratch ICE-mid-0.6
+[ 7.18 h] 468/1110 seed12 scratch ICE-mid
+[ 7.18 h] 469/1110 seed12 forget ICE-mid
+[ 7.22 h] 470/1110 seed12 ft HIDDEN-ICE-0.6
+[ 7.23 h] 471/1110 seed12 forget HIDDEN-ICE-0.6
+[ 7.26 h] 472/1110 seed12 scratch HIDDEN-ICE-0.6
+[ 7.27 h] 473/1110 seed12 scratch HIDDEN-ICE-0.9
+[ 7.28 h] 474/1110 seed12 ft HIDDEN-ICE-0.9
+[ 7.28 h] 475/1110 seed13 scripted CONTROL
+[ 7.28 h] 476/1110 seed13 scripted T1.0
+[ 7.28 h] 477/1110 seed12 forget HIDDEN-ICE-0.9
+[ 7.28 h] 478/1110 seed13 scripted T1.5
+[ 7.28 h] 479/1110 seed13 scripted ICE-mid-0.6
+[ 7.29 h] 480/1110 seed13 scripted ICE-mid
+[ 7.29 h] 481/1110 seed13 scripted HIDDEN-ICE-0.9
+[ 7.29 h] 482/1110 seed13 scripted HIDDEN-ICE-0.6
+[ 7.29 h] 483/1110 seed13 scripted BRIDGE-wide
+[ 7.29 h] 484/1110 seed13 scripted BRIDGE
+[ 7.36 h] 485/1110 seed12 scratch BRIDGE-wide
+[ 7.38 h] 486/1110 seed12 forget BRIDGE-wide
+[ 7.38 h] 487/1110 seed12 ft BRIDGE-wide
+[ 7.44 h] 488/1110 seed12 scratch BRIDGE
+[ 7.44 h] 489/1110 seed13 scratch T1.0
+[ 7.45 h] 490/1110 seed12 forget BRIDGE
+[ 7.45 h] 491/1110 seed13 base 
+[ 7.46 h] 492/1110 seed13 scratch CONTROL
+[ 7.46 h] 493/1110 seed12 ft BRIDGE
+[ 7.51 h] 494/1110 seed13 scratch ICE-mid
+[ 7.52 h] 495/1110 seed13 scratch T1.5
+[ 7.53 h] 496/1110 seed13 scratch ICE-mid-0.6
+[ 7.58 h] 497/1110 seed13 scratch HIDDEN-ICE-0.9
+[ 7.60 h] 498/1110 seed13 scratch HIDDEN-ICE-0.6
+[ 7.64 h] 499/1110 seed13 scratch BRIDGE-wide
+[ 7.64 h] 500/1110 seed13 ft T1.0
+[ 7.66 h] 501/1110 seed13 ft CONTROL
+[ 7.68 h] 502/1110 seed13 forget T1.0
+[ 7.69 h] 503/1110 seed13 forget CONTROL
+[ 7.73 h] 504/1110 seed13 ft T1.5
+[ 7.75 h] 505/1110 seed13 forget T1.5
+[ 7.78 h] 506/1110 seed13 ft ICE-mid-0.6
+[ 7.81 h] 507/1110 seed13 ft ICE-mid
+[ 7.82 h] 508/1110 seed13 forget ICE-mid-0.6
+[ 7.83 h] 509/1110 seed13 forget ICE-mid
+[ 7.85 h] 510/1110 seed13 ft HIDDEN-ICE-0.9
+[ 7.86 h] 511/1110 seed13 ft HIDDEN-ICE-0.6
+[ 7.86 h] 512/1110 seed14 scripted CONTROL
+[ 7.86 h] 513/1110 seed14 scripted T1.0
+[ 7.87 h] 514/1110 seed14 scripted T1.5
+[ 7.87 h] 515/1110 seed14 scripted ICE-mid-0.6
+[ 7.87 h] 516/1110 seed14 scripted ICE-mid
+[ 7.87 h] 517/1110 seed14 scripted HIDDEN-ICE-0.6
+[ 7.87 h] 518/1110 seed14 scripted HIDDEN-ICE-0.9
+[ 7.87 h] 519/1110 seed14 scripted BRIDGE-wide
+[ 7.87 h] 520/1110 seed14 scripted BRIDGE
+[ 7.90 h] 521/1110 seed13 forget HIDDEN-ICE-0.6
+[ 7.91 h] 522/1110 seed13 forget HIDDEN-ICE-0.9
+[ 7.99 h] 523/1110 seed14 base 
+[ 8.00 h] 524/1110 seed14 scratch CONTROL
+[ 8.01 h] 525/1110 seed13 ft BRIDGE-wide
+[ 8.03 h] 526/1110 seed14 scratch T1.0
+[ 8.03 h] 527/1110 seed13 scratch BRIDGE
+[ 8.03 h] 528/1110 seed14 scratch T1.5
+[ 8.03 h] 529/1110 seed13 forget BRIDGE-wide
+[ 8.08 h] 530/1110 seed13 forget BRIDGE
+[ 8.10 h] 531/1110 seed13 ft BRIDGE
+[ 8.13 h] 532/1110 seed14 ft CONTROL
+[ 8.13 h] 533/1110 seed14 forget CONTROL
+[ 8.15 h] 534/1110 seed14 ft T1.0
+[ 8.17 h] 535/1110 seed14 forget T1.0
+[ 8.17 h] 536/1110 seed14 ft ICE-mid-0.6
+[ 8.17 h] 537/1110 seed14 ft T1.5
+[ 8.17 h] 538/1110 seed14 forget T1.5
+[ 8.22 h] 539/1110 seed14 forget ICE-mid-0.6
+[ 8.22 h] 540/1110 seed14 scratch ICE-mid-0.6
+[ 8.24 h] 541/1110 seed14 forget ICE-mid
+[ 8.24 h] 542/1110 seed14 ft ICE-mid
+[ 8.25 h] 543/1110 seed14 scratch ICE-mid
+[ 8.28 h] 544/1110 seed14 ft HIDDEN-ICE-0.9
+[ 8.29 h] 545/1110 seed14 scratch HIDDEN-ICE-0.6
+[ 8.30 h] 546/1110 seed14 ft HIDDEN-ICE-0.6
+[ 8.30 h] 547/1110 seed14 forget HIDDEN-ICE-0.6
+[ 8.31 h] 548/1110 seed14 scratch HIDDEN-ICE-0.9
+[ 8.32 h] 549/1110 seed15 scripted CONTROL
+[ 8.32 h] 550/1110 seed15 scripted T1.0
+[ 8.32 h] 551/1110 seed15 scripted T1.5
+[ 8.32 h] 552/1110 seed15 scripted ICE-mid-0.6
+[ 8.32 h] 553/1110 seed14 forget HIDDEN-ICE-0.9
+[ 8.32 h] 554/1110 seed15 scripted ICE-mid
+[ 8.32 h] 555/1110 seed15 scripted HIDDEN-ICE-0.9
+[ 8.32 h] 556/1110 seed15 scripted HIDDEN-ICE-0.6
+[ 8.33 h] 557/1110 seed15 scripted BRIDGE-wide
+[ 8.33 h] 558/1110 seed15 scripted BRIDGE
+[ 8.40 h] 559/1110 seed14 scratch BRIDGE-wide
+[ 8.42 h] 560/1110 seed14 forget BRIDGE-wide
+[ 8.43 h] 561/1110 seed14 ft BRIDGE-wide
+[ 8.46 h] 562/1110 seed15 base 
+[ 8.47 h] 563/1110 seed14 scratch BRIDGE
+[ 8.48 h] 564/1110 seed15 scratch T1.0
+[ 8.49 h] 565/1110 seed15 scratch CONTROL
+[ 8.50 h] 566/1110 seed14 forget BRIDGE
+[ 8.51 h] 567/1110 seed14 ft BRIDGE
+[ 8.54 h] 568/1110 seed15 scratch ICE-mid
+[ 8.57 h] 569/1110 seed15 scratch T1.5
+[ 8.57 h] 570/1110 seed15 scratch ICE-mid-0.6
+[ 8.64 h] 571/1110 seed15 ft CONTROL
+[ 8.65 h] 572/1110 seed15 forget CONTROL
+[ 8.65 h] 573/1110 seed15 ft T1.0
+[ 8.66 h] 574/1110 seed15 forget T1.0
+[ 8.68 h] 575/1110 seed15 ft T1.5
+[ 8.69 h] 576/1110 seed15 forget T1.5
+[ 8.70 h] 577/1110 seed15 ft ICE-mid
+[ 8.71 h] 578/1110 seed15 ft ICE-mid-0.6
+[ 8.73 h] 579/1110 seed15 forget ICE-mid-0.6
+[ 8.76 h] 580/1110 seed15 forget ICE-mid
+[ 8.80 h] 581/1110 seed15 ft HIDDEN-ICE-0.9
+[ 8.81 h] 582/1110 seed15 scratch HIDDEN-ICE-0.6
+[ 8.81 h] 583/1110 seed15 scratch HIDDEN-ICE-0.9
+[ 8.81 h] 584/1110 seed15 forget HIDDEN-ICE-0.6
+[ 8.81 h] 585/1110 seed15 ft HIDDEN-ICE-0.6
+[ 8.82 h] 586/1110 seed16 scripted CONTROL
+[ 8.82 h] 587/1110 seed15 forget HIDDEN-ICE-0.9
+[ 8.82 h] 588/1110 seed16 scripted T1.0
+[ 8.82 h] 589/1110 seed16 scripted T1.5
+[ 8.82 h] 590/1110 seed16 scripted ICE-mid
+[ 8.82 h] 591/1110 seed16 scripted ICE-mid-0.6
+[ 8.82 h] 592/1110 seed16 scripted HIDDEN-ICE-0.9
+[ 8.82 h] 593/1110 seed16 scripted HIDDEN-ICE-0.6
+[ 8.83 h] 594/1110 seed16 scripted BRIDGE-wide
+[ 8.83 h] 595/1110 seed16 scripted BRIDGE
+[ 8.96 h] 596/1110 seed15 ft BRIDGE-wide
+[ 8.96 h] 597/1110 seed15 scratch BRIDGE-wide
+[ 8.97 h] 598/1110 seed15 forget BRIDGE-wide
+[ 8.97 h] 599/1110 seed16 scratch T1.0
+[ 8.99 h] 600/1110 seed16 scratch CONTROL
+[ 9.04 h] 601/1110 seed15 scratch BRIDGE
+[ 9.05 h] 602/1110 seed16 base 
+[ 9.08 h] 603/1110 seed15 forget BRIDGE
+[ 9.10 h] 604/1110 seed16 scratch ICE-mid
+[ 9.10 h] 605/1110 seed15 ft BRIDGE
+[ 9.11 h] 606/1110 seed16 scratch ICE-mid-0.6
+[ 9.12 h] 607/1110 seed16 scratch T1.5
+[ 9.13 h] 608/1110 seed16 scratch HIDDEN-ICE-0.9
+[ 9.13 h] 609/1110 seed16 scratch HIDDEN-ICE-0.6
+[ 9.23 h] 610/1110 seed16 scratch BRIDGE-wide
+[ 9.29 h] 611/1110 seed16 ft CONTROL
+[ 9.29 h] 612/1110 seed16 forget T1.0
+[ 9.29 h] 613/1110 seed16 ft T1.0
+[ 9.32 h] 614/1110 seed16 forget CONTROL
+[ 9.34 h] 615/1110 seed16 ft T1.5
+[ 9.34 h] 616/1110 seed16 forget ICE-mid-0.6
+[ 9.34 h] 617/1110 seed16 forget T1.5
+[ 9.35 h] 618/1110 seed16 ft ICE-mid-0.6
+[ 9.42 h] 619/1110 seed16 ft ICE-mid
+[ 9.47 h] 620/1110 seed16 forget ICE-mid
+[ 9.49 h] 621/1110 seed16 ft HIDDEN-ICE-0.9
+[ 9.50 h] 622/1110 seed16 ft HIDDEN-ICE-0.6
+[ 9.50 h] 623/1110 seed16 forget HIDDEN-ICE-0.6
+[ 9.50 h] 624/1110 seed17 scripted CONTROL
+[ 9.50 h] 625/1110 seed17 scripted T1.0
+[ 9.50 h] 626/1110 seed17 scripted T1.5
+[ 9.50 h] 627/1110 seed17 scripted ICE-mid-0.6
+[ 9.50 h] 628/1110 seed17 scripted ICE-mid
+[ 9.50 h] 629/1110 seed17 scripted HIDDEN-ICE-0.9
+[ 9.50 h] 630/1110 seed17 scripted HIDDEN-ICE-0.6
+[ 9.51 h] 631/1110 seed17 scripted BRIDGE-wide
+[ 9.51 h] 632/1110 seed17 scripted BRIDGE
+[ 9.53 h] 633/1110 seed16 forget HIDDEN-ICE-0.9
+[ 9.57 h] 634/1110 seed16 forget BRIDGE-wide
+[ 9.59 h] 635/1110 seed16 ft BRIDGE-wide
+[ 9.61 h] 636/1110 seed16 ft BRIDGE
+[ 9.64 h] 637/1110 seed17 scratch CONTROL
+[ 9.64 h] 638/1110 seed17 scratch T1.0
+[ 9.65 h] 639/1110 seed16 scratch BRIDGE
+[ 9.66 h] 640/1110 seed17 scratch T1.5
+[ 9.66 h] 641/1110 seed16 forget BRIDGE
+[ 9.67 h] 642/1110 seed18 scripted CONTROL
+[ 9.67 h] 643/1110 seed18 scripted T1.0
+[ 9.67 h] 644/1110 seed18 scripted T1.5
+[ 9.67 h] 645/1110 seed18 scripted ICE-mid-0.6
+[ 9.67 h] 646/1110 seed18 scripted ICE-mid
+[ 9.67 h] 647/1110 seed18 scripted HIDDEN-ICE-0.6
+[ 9.67 h] 648/1110 seed18 scripted HIDDEN-ICE-0.9
+[ 9.68 h] 649/1110 seed18 scripted BRIDGE-wide
+[ 9.68 h] 650/1110 seed18 scripted BRIDGE
+[ 9.68 h] 651/1110 seed17 scratch ICE-mid
+[ 9.69 h] 652/1110 seed17 base 
+[ 9.69 h] 653/1110 seed17 scratch ICE-mid-0.6
+[ 9.73 h] 654/1110 seed17 scratch HIDDEN-ICE-0.6
+[ 9.73 h] 655/1110 seed17 scratch HIDDEN-ICE-0.9
+[ 9.80 h] 656/1110 seed17 scratch BRIDGE-wide
+[ 9.81 h] 657/1110 seed18 scratch T1.0
+[ 9.81 h] 658/1110 seed18 scratch CONTROL
+[ 9.83 h] 659/1110 seed17 scratch BRIDGE
+[ 9.84 h] 660/1110 seed17 forget CONTROL
+[ 9.85 h] 661/1110 seed17 ft CONTROL
+[ 9.88 h] 662/1110 seed17 forget T1.0
+[ 9.89 h] 663/1110 seed17 ft T1.0
+[ 9.93 h] 664/1110 seed18 base 
+[ 9.95 h] 665/1110 seed17 forget ICE-mid
+[ 9.96 h] 666/1110 seed17 forget T1.5
+[ 9.96 h] 667/1110 seed17 ft ICE-mid
+[ 9.96 h] 668/1110 seed17 ft T1.5
+[ 9.96 h] 669/1110 seed17 forget ICE-mid-0.6
+[ 9.96 h] 670/1110 seed17 ft ICE-mid-0.6
+[10.02 h] 671/1110 seed17 forget HIDDEN-ICE-0.6
+[10.03 h] 672/1110 seed17 ft HIDDEN-ICE-0.6
+[10.04 h] 673/1110 seed17 ft HIDDEN-ICE-0.9
+[10.06 h] 674/1110 seed17 forget HIDDEN-ICE-0.9
+[10.14 h] 675/1110 seed18 ft CONTROL
+[10.16 h] 676/1110 seed17 forget BRIDGE-wide
+[10.18 h] 677/1110 seed18 forget CONTROL
+[10.19 h] 678/1110 seed17 ft BRIDGE-wide
+[10.21 h] 679/1110 seed17 forget BRIDGE
+[10.21 h] 680/1110 seed18 ft T1.0
+[10.21 h] 681/1110 seed18 forget T1.0
+[10.23 h] 682/1110 seed17 ft BRIDGE
+[10.24 h] 683/1110 seed18 ft T1.5
+[10.30 h] 684/1110 seed18 forget T1.5
+[10.31 h] 685/1110 seed18 scratch T1.5
+[10.32 h] 686/1110 seed18 forget ICE-mid
+[10.32 h] 687/1110 seed18 scratch ICE-mid
+[10.33 h] 688/1110 seed18 forget ICE-mid-0.6
+[10.33 h] 689/1110 seed18 scratch ICE-mid-0.6
+[10.34 h] 690/1110 seed18 ft ICE-mid
+[10.34 h] 691/1110 seed18 ft ICE-mid-0.6
+[10.40 h] 692/1110 seed18 ft HIDDEN-ICE-0.6
+[10.43 h] 693/1110 seed18 scratch HIDDEN-ICE-0.9
+[10.43 h] 694/1110 seed18 scratch HIDDEN-ICE-0.6
+[10.44 h] 695/1110 seed18 forget HIDDEN-ICE-0.9
+[10.44 h] 696/1110 seed18 forget HIDDEN-ICE-0.6
+[10.44 h] 697/1110 seed19 scripted CONTROL
+[10.44 h] 698/1110 seed19 scripted T1.0
+[10.44 h] 699/1110 seed19 scripted T1.5
+[10.45 h] 700/1110 seed19 scripted ICE-mid-0.6
+[10.45 h] 701/1110 seed18 ft HIDDEN-ICE-0.9
+[10.45 h] 702/1110 seed19 scripted ICE-mid
+[10.45 h] 703/1110 seed19 scripted HIDDEN-ICE-0.6
+[10.45 h] 704/1110 seed19 scripted HIDDEN-ICE-0.9
+[10.45 h] 705/1110 seed19 scripted BRIDGE-wide
+[10.45 h] 706/1110 seed19 scripted BRIDGE
+[10.50 h] 707/1110 seed18 scratch BRIDGE-wide
+[10.55 h] 708/1110 seed18 forget BRIDGE-wide
+[10.56 h] 709/1110 seed18 ft BRIDGE-wide
+[10.57 h] 710/1110 seed19 scratch T1.0
+[10.58 h] 711/1110 seed19 scratch CONTROL
+[10.60 h] 712/1110 seed19 base 
+[10.62 h] 713/1110 seed18 scratch BRIDGE
+[10.63 h] 714/1110 seed19 scratch T1.5
+[10.65 h] 715/1110 seed19 scratch ICE-mid
+[10.66 h] 716/1110 seed18 forget BRIDGE
+[10.66 h] 717/1110 seed18 ft BRIDGE
+[10.67 h] 718/1110 seed19 scratch ICE-mid-0.6
+[10.67 h] 719/1110 seed19 scratch HIDDEN-ICE-0.9
+[10.69 h] 720/1110 seed19 scratch HIDDEN-ICE-0.6
+[10.73 h] 721/1110 seed19 ft CONTROL
+[10.76 h] 722/1110 seed19 forget CONTROL
+[10.77 h] 723/1110 seed19 ft T1.0
+[10.79 h] 724/1110 seed19 forget T1.0
+[10.79 h] 725/1110 seed19 ft ICE-mid
+[10.79 h] 726/1110 seed19 forget T1.5
+[10.79 h] 727/1110 seed19 ft ICE-mid-0.6
+[10.79 h] 728/1110 seed19 forget ICE-mid-0.6
+[10.79 h] 729/1110 seed19 ft T1.5
+[10.83 h] 730/1110 seed19 forget ICE-mid
+[10.88 h] 731/1110 seed19 ft HIDDEN-ICE-0.6
+[10.88 h] 732/1110 seed19 ft HIDDEN-ICE-0.9
+[10.89 h] 733/1110 seed19 forget HIDDEN-ICE-0.9
+[10.89 h] 734/1110 seed20 scripted CONTROL
+[10.89 h] 735/1110 seed20 scripted T1.0
+[10.89 h] 736/1110 seed19 forget HIDDEN-ICE-0.6
+[10.89 h] 737/1110 seed20 scripted T1.5
+[10.89 h] 738/1110 seed20 scripted ICE-mid-0.6
+[10.89 h] 739/1110 seed20 scripted ICE-mid
+[10.89 h] 740/1110 seed20 scripted HIDDEN-ICE-0.9
+[10.90 h] 741/1110 seed20 scripted HIDDEN-ICE-0.6
+[10.90 h] 742/1110 seed20 scripted BRIDGE-wide
+[10.90 h] 743/1110 seed20 scripted BRIDGE
+[10.95 h] 744/1110 seed19 scratch BRIDGE-wide
+[10.98 h] 745/1110 seed19 forget BRIDGE-wide
+[10.99 h] 746/1110 seed19 ft BRIDGE-wide
+[11.01 h] 747/1110 seed20 base 
+[11.03 h] 748/1110 seed19 ft BRIDGE
+[11.04 h] 749/1110 seed20 scratch CONTROL
+[11.04 h] 750/1110 seed20 scratch T1.0
+[11.04 h] 751/1110 seed19 forget BRIDGE
+[11.07 h] 752/1110 seed19 scratch BRIDGE
+[11.08 h] 753/1110 seed20 scratch ICE-mid
+[11.09 h] 754/1110 seed20 scratch T1.5
+[11.11 h] 755/1110 seed20 scratch ICE-mid-0.6
+[11.17 h] 756/1110 seed20 ft CONTROL
+[11.19 h] 757/1110 seed20 forget CONTROL
+[11.20 h] 758/1110 seed20 ft T1.0
+[11.20 h] 759/1110 seed20 forget T1.0
+[11.20 h] 760/1110 seed20 ft T1.5
+[11.23 h] 761/1110 seed20 ft ICE-mid
+[11.23 h] 762/1110 seed20 forget T1.5
+[11.23 h] 763/1110 seed20 ft ICE-mid-0.6
+[11.24 h] 764/1110 seed20 forget ICE-mid-0.6
+[11.28 h] 765/1110 seed20 forget ICE-mid
+[11.31 h] 766/1110 seed20 ft HIDDEN-ICE-0.9
+[11.33 h] 767/1110 seed20 scratch HIDDEN-ICE-0.6
+[11.33 h] 768/1110 seed20 ft HIDDEN-ICE-0.6
+[11.33 h] 769/1110 seed20 scratch HIDDEN-ICE-0.9
+[11.34 h] 770/1110 seed20 forget HIDDEN-ICE-0.9
+[11.34 h] 771/1110 seed20 forget HIDDEN-ICE-0.6
+[11.34 h] 772/1110 seed21 scripted CONTROL
+[11.34 h] 773/1110 seed21 scripted T1.0
+[11.34 h] 774/1110 seed21 scripted T1.5
+[11.34 h] 775/1110 seed21 scripted ICE-mid-0.6
+[11.34 h] 776/1110 seed21 scripted ICE-mid
+[11.34 h] 777/1110 seed21 scripted HIDDEN-ICE-0.9
+[11.34 h] 778/1110 seed21 scripted HIDDEN-ICE-0.6
+[11.34 h] 779/1110 seed21 scripted BRIDGE-wide
+[11.34 h] 780/1110 seed21 scripted BRIDGE
+[11.44 h] 781/1110 seed20 forget BRIDGE-wide
+[11.45 h] 782/1110 seed20 scratch BRIDGE-wide
+[11.45 h] 783/1110 seed20 ft BRIDGE-wide
+[11.47 h] 784/1110 seed21 scratch CONTROL
+[11.47 h] 785/1110 seed21 scratch T1.0
+[11.47 h] 786/1110 seed21 base 
+[11.53 h] 787/1110 seed20 scratch BRIDGE
+[11.54 h] 788/1110 seed21 scratch ICE-mid
+[11.55 h] 789/1110 seed21 scratch HIDDEN-ICE-0.9
+[11.56 h] 790/1110 seed21 scratch ICE-mid-0.6
+[11.57 h] 791/1110 seed20 forget BRIDGE
+[11.57 h] 792/1110 seed21 scratch T1.5
+[11.58 h] 793/1110 seed21 scratch HIDDEN-ICE-0.6
+[11.58 h] 794/1110 seed20 ft BRIDGE
+[11.60 h] 795/1110 seed21 ft CONTROL
+[11.66 h] 796/1110 seed21 forget CONTROL
+[11.67 h] 797/1110 seed21 ft T1.0
+[11.68 h] 798/1110 seed21 ft ICE-mid
+[11.68 h] 799/1110 seed21 forget T1.0
+[11.69 h] 800/1110 seed21 ft ICE-mid-0.6
+[11.69 h] 801/1110 seed21 ft T1.5
+[11.70 h] 802/1110 seed21 forget ICE-mid-0.6
+[11.70 h] 803/1110 seed21 forget T1.5
+[11.70 h] 804/1110 seed21 forget ICE-mid
+[11.77 h] 805/1110 seed21 ft HIDDEN-ICE-0.9
+[11.78 h] 806/1110 seed21 forget HIDDEN-ICE-0.9
+[11.78 h] 807/1110 seed21 ft HIDDEN-ICE-0.6
+[11.78 h] 808/1110 seed22 scripted CONTROL
+[11.79 h] 809/1110 seed22 scripted T1.0
+[11.79 h] 810/1110 seed22 scripted T1.5
+[11.79 h] 811/1110 seed22 scripted ICE-mid-0.6
+[11.79 h] 812/1110 seed22 scripted ICE-mid
+[11.79 h] 813/1110 seed21 forget HIDDEN-ICE-0.6
+[11.79 h] 814/1110 seed22 scripted HIDDEN-ICE-0.6
+[11.79 h] 815/1110 seed22 scripted HIDDEN-ICE-0.9
+[11.80 h] 816/1110 seed22 scripted BRIDGE-wide
+[11.80 h] 817/1110 seed22 scripted BRIDGE
+[11.86 h] 818/1110 seed21 scratch BRIDGE-wide
+[11.88 h] 819/1110 seed21 forget BRIDGE-wide
+[11.88 h] 820/1110 seed21 ft BRIDGE-wide
+[11.92 h] 821/1110 seed21 forget BRIDGE
+[11.93 h] 822/1110 seed22 base 
+[11.94 h] 823/1110 seed21 ft BRIDGE
+[11.94 h] 824/1110 seed22 scratch T1.0
+[11.96 h] 825/1110 seed21 scratch BRIDGE
+[12.05 h] 826/1110 seed22 scratch CONTROL
+[12.06 h] 827/1110 seed22 scratch T1.5
+[12.11 h] 828/1110 seed22 ft T1.0
+[12.11 h] 829/1110 seed22 scratch ICE-mid
+[12.11 h] 830/1110 seed22 scratch ICE-mid-0.6
+[12.14 h] 831/1110 seed22 forget T1.0
+[12.16 h] 832/1110 seed22 scratch HIDDEN-ICE-0.6
+[12.19 h] 833/1110 seed22 ft CONTROL
+[12.27 h] 834/1110 seed22 forget CONTROL
+[12.28 h] 835/1110 seed22 ft T1.5
+[12.33 h] 836/1110 seed22 forget T1.5
+[12.35 h] 837/1110 seed22 ft ICE-mid
+[12.38 h] 838/1110 seed22 ft ICE-mid-0.6
+[12.41 h] 839/1110 seed22 ft HIDDEN-ICE-0.6
+[12.41 h] 840/1110 seed22 forget ICE-mid-0.6
+[12.41 h] 841/1110 seed22 forget ICE-mid
+[12.48 h] 842/1110 seed22 ft HIDDEN-ICE-0.9
+[12.51 h] 843/1110 seed22 forget HIDDEN-ICE-0.6
+[12.55 h] 844/1110 seed22 scratch HIDDEN-ICE-0.9
+[12.56 h] 845/1110 seed23 scripted CONTROL
+[12.56 h] 846/1110 seed23 scripted T1.0
+[12.56 h] 847/1110 seed22 forget HIDDEN-ICE-0.9
+[12.56 h] 848/1110 seed23 scripted T1.5
+[12.56 h] 849/1110 seed23 scripted ICE-mid-0.6
+[12.56 h] 850/1110 seed23 scripted ICE-mid
+[12.57 h] 851/1110 seed23 scripted HIDDEN-ICE-0.9
+[12.57 h] 852/1110 seed23 scripted HIDDEN-ICE-0.6
+[12.57 h] 853/1110 seed23 scripted BRIDGE-wide
+[12.57 h] 854/1110 seed23 scripted BRIDGE
+[12.58 h] 855/1110 seed22 ft BRIDGE-wide
+[12.60 h] 856/1110 seed22 forget BRIDGE-wide
+[12.61 h] 857/1110 seed22 scratch BRIDGE-wide
+[12.65 h] 858/1110 seed22 forget BRIDGE
+[12.65 h] 859/1110 seed22 ft BRIDGE
+[12.67 h] 860/1110 seed22 scratch BRIDGE
+[12.70 h] 861/1110 seed23 base 
+[12.71 h] 862/1110 seed23 scratch T1.0
+[12.74 h] 863/1110 seed23 scratch ICE-mid
+[12.75 h] 864/1110 seed23 scratch T1.5
+[12.75 h] 865/1110 seed23 scratch CONTROL
+[12.76 h] 866/1110 seed23 scratch ICE-mid-0.6
+[12.78 h] 867/1110 seed23 scratch HIDDEN-ICE-0.9
+[12.81 h] 868/1110 seed23 scratch HIDDEN-ICE-0.6
+[12.85 h] 869/1110 seed23 scratch BRIDGE-wide
+[12.91 h] 870/1110 seed23 forget T1.0
+[12.91 h] 871/1110 seed23 ft T1.0
+[12.92 h] 872/1110 seed23 ft CONTROL
+[12.93 h] 873/1110 seed23 forget CONTROL
+[12.95 h] 874/1110 seed23 ft T1.5
+[12.96 h] 875/1110 seed23 forget T1.5
+[12.99 h] 876/1110 seed23 ft ICE-mid-0.6
+[13.02 h] 877/1110 seed23 forget ICE-mid-0.6
+[13.03 h] 878/1110 seed23 ft ICE-mid
+[13.08 h] 879/1110 seed23 forget ICE-mid
+[13.09 h] 880/1110 seed23 ft HIDDEN-ICE-0.9
+[13.12 h] 881/1110 seed23 ft HIDDEN-ICE-0.6
+[13.12 h] 882/1110 seed24 scripted CONTROL
+[13.12 h] 883/1110 seed24 scripted T1.0
+[13.13 h] 884/1110 seed24 scripted T1.5
+[13.13 h] 885/1110 seed24 scripted ICE-mid-0.6
+[13.13 h] 886/1110 seed24 scripted ICE-mid
+[13.13 h] 887/1110 seed24 scripted HIDDEN-ICE-0.6
+[13.13 h] 888/1110 seed24 scripted HIDDEN-ICE-0.9
+[13.13 h] 889/1110 seed23 forget HIDDEN-ICE-0.9
+[13.13 h] 890/1110 seed24 scripted BRIDGE-wide
+[13.13 h] 891/1110 seed24 scripted BRIDGE
+[13.14 h] 892/1110 seed23 forget HIDDEN-ICE-0.6
+[13.24 h] 893/1110 seed23 ft BRIDGE-wide
+[13.24 h] 894/1110 seed24 base 
+[13.25 h] 895/1110 seed23 forget BRIDGE-wide
+[13.30 h] 896/1110 seed23 scratch BRIDGE
+[13.30 h] 897/1110 seed23 forget BRIDGE
+[13.30 h] 898/1110 seed24 scratch T1.0
+[13.31 h] 899/1110 seed24 scratch CONTROL
+[13.32 h] 900/1110 seed24 scratch T1.5
+[13.32 h] 901/1110 seed23 ft BRIDGE
+[13.38 h] 902/1110 seed24 scratch ICE-mid-0.6
+[13.41 h] 903/1110 seed24 ft CONTROL
+[13.43 h] 904/1110 seed24 forget CONTROL
+[13.48 h] 905/1110 seed24 forget ICE-mid-0.6
+[13.48 h] 906/1110 seed24 forget T1.0
+[13.48 h] 907/1110 seed24 ft T1.0
+[13.48 h] 908/1110 seed24 ft T1.5
+[13.48 h] 909/1110 seed24 ft ICE-mid-0.6
+[13.49 h] 910/1110 seed24 forget T1.5
+[13.51 h] 911/1110 seed24 ft ICE-mid
+[13.54 h] 912/1110 seed24 forget ICE-mid
+[13.54 h] 913/1110 seed24 scratch ICE-mid
+[13.60 h] 914/1110 seed24 ft HIDDEN-ICE-0.9
+[13.60 h] 915/1110 seed24 scratch HIDDEN-ICE-0.9
+[13.61 h] 916/1110 seed24 forget HIDDEN-ICE-0.9
+[13.63 h] 917/1110 seed24 scratch HIDDEN-ICE-0.6
+[13.64 h] 918/1110 seed24 ft HIDDEN-ICE-0.6
+[13.64 h] 919/1110 seed25 scripted CONTROL
+[13.64 h] 920/1110 seed25 scripted T1.0
+[13.65 h] 921/1110 seed25 scripted T1.5
+[13.65 h] 922/1110 seed24 forget HIDDEN-ICE-0.6
+[13.65 h] 923/1110 seed25 scripted ICE-mid
+[13.65 h] 924/1110 seed25 scripted ICE-mid-0.6
+[13.65 h] 925/1110 seed25 scripted HIDDEN-ICE-0.9
+[13.65 h] 926/1110 seed25 scripted HIDDEN-ICE-0.6
+[13.65 h] 927/1110 seed25 scripted BRIDGE-wide
+[13.65 h] 928/1110 seed25 scripted BRIDGE
+[13.74 h] 929/1110 seed24 scratch BRIDGE-wide
+[13.76 h] 930/1110 seed25 base 
+[13.76 h] 931/1110 seed24 ft BRIDGE-wide
+[13.78 h] 932/1110 seed24 forget BRIDGE-wide
+[13.80 h] 933/1110 seed25 scratch CONTROL
+[13.80 h] 934/1110 seed25 scratch T1.0
+[13.84 h] 935/1110 seed24 scratch BRIDGE
+[13.88 h] 936/1110 seed24 forget BRIDGE
+[13.89 h] 937/1110 seed25 scratch T1.5
+[13.90 h] 938/1110 seed24 ft BRIDGE
+[13.92 h] 939/1110 seed25 ft CONTROL
+[13.92 h] 940/1110 seed25 forget CONTROL
+[13.94 h] 941/1110 seed25 ft T1.0
+[13.96 h] 942/1110 seed25 ft T1.5
+[13.96 h] 943/1110 seed25 forget T1.0
+[14.00 h] 944/1110 seed25 forget T1.5
+[14.03 h] 945/1110 seed25 ft ICE-mid-0.6
+[14.03 h] 946/1110 seed25 ft ICE-mid
+[14.03 h] 947/1110 seed25 forget ICE-mid
+[14.04 h] 948/1110 seed25 scratch ICE-mid-0.6
+[14.04 h] 949/1110 seed25 forget ICE-mid-0.6
+[14.05 h] 950/1110 seed25 scratch ICE-mid
+[14.11 h] 951/1110 seed25 ft HIDDEN-ICE-0.6
+[14.12 h] 952/1110 seed25 forget HIDDEN-ICE-0.6
+[14.14 h] 953/1110 seed25 ft HIDDEN-ICE-0.9
+[14.14 h] 954/1110 seed25 scratch HIDDEN-ICE-0.9
+[14.15 h] 955/1110 seed25 scratch HIDDEN-ICE-0.6
+[14.15 h] 956/1110 seed26 scripted CONTROL
+[14.15 h] 957/1110 seed26 scripted T1.0
+[14.15 h] 958/1110 seed26 scripted T1.5
+[14.15 h] 959/1110 seed26 scripted ICE-mid-0.6
+[14.15 h] 960/1110 seed25 forget HIDDEN-ICE-0.9
+[14.15 h] 961/1110 seed26 scripted ICE-mid
+[14.16 h] 962/1110 seed26 scripted HIDDEN-ICE-0.9
+[14.16 h] 963/1110 seed26 scripted HIDDEN-ICE-0.6
+[14.16 h] 964/1110 seed26 scripted BRIDGE-wide
+[14.16 h] 965/1110 seed26 scripted BRIDGE
+[14.26 h] 966/1110 seed25 scratch BRIDGE-wide
+[14.28 h] 967/1110 seed25 ft BRIDGE-wide
+[14.28 h] 968/1110 seed25 forget BRIDGE-wide
+[14.30 h] 969/1110 seed26 scratch T1.0
+[14.33 h] 970/1110 seed26 base 
+[14.34 h] 971/1110 seed26 scratch CONTROL
+[14.37 h] 972/1110 seed25 scratch BRIDGE
+[14.39 h] 973/1110 seed25 forget BRIDGE
+[14.40 h] 974/1110 seed25 ft BRIDGE
+[14.41 h] 975/1110 seed26 scratch ICE-mid
+[14.42 h] 976/1110 seed26 scratch T1.5
+[14.45 h] 977/1110 seed26 scratch ICE-mid-0.6
+[14.46 h] 978/1110 seed26 scratch HIDDEN-ICE-0.6
+[14.53 h] 979/1110 seed26 ft T1.0
+[14.54 h] 980/1110 seed26 forget CONTROL
+[14.54 h] 981/1110 seed26 forget T1.0
+[14.55 h] 982/1110 seed26 ft CONTROL
+[14.58 h] 983/1110 seed26 forget T1.5
+[14.60 h] 984/1110 seed26 ft T1.5
+[14.62 h] 985/1110 seed26 ft ICE-mid
+[14.62 h] 986/1110 seed26 ft ICE-mid-0.6
+[14.62 h] 987/1110 seed26 forget ICE-mid-0.6
+[14.67 h] 988/1110 seed26 forget ICE-mid
+[14.71 h] 989/1110 seed26 ft HIDDEN-ICE-0.9
+[14.72 h] 990/1110 seed26 forget HIDDEN-ICE-0.6
+[14.73 h] 991/1110 seed26 forget HIDDEN-ICE-0.9
+[14.73 h] 992/1110 seed26 scratch HIDDEN-ICE-0.9
+[14.73 h] 993/1110 seed27 scripted CONTROL
+[14.74 h] 994/1110 seed27 scripted T1.0
+[14.74 h] 995/1110 seed27 scripted T1.5
+[14.74 h] 996/1110 seed26 ft HIDDEN-ICE-0.6
+[14.74 h] 997/1110 seed27 scripted ICE-mid
+[14.74 h] 998/1110 seed27 scripted ICE-mid-0.6
+[14.74 h] 999/1110 seed27 scripted HIDDEN-ICE-0.9
+[14.74 h] 1000/1110 seed27 scripted HIDDEN-ICE-0.6
+[14.74 h] 1001/1110 seed27 scripted BRIDGE-wide
+[14.74 h] 1002/1110 seed27 scripted BRIDGE
+[14.80 h] 1003/1110 seed26 scratch BRIDGE-wide
+[14.86 h] 1004/1110 seed26 forget BRIDGE-wide
+[14.87 h] 1005/1110 seed26 ft BRIDGE-wide
+[14.89 h] 1006/1110 seed27 scratch CONTROL
+[14.89 h] 1007/1110 seed27 scratch T1.0
+[14.92 h] 1008/1110 seed26 scratch BRIDGE
+[14.94 h] 1009/1110 seed26 ft BRIDGE
+[14.95 h] 1010/1110 seed27 scratch T1.5
+[14.95 h] 1011/1110 seed26 forget BRIDGE
+[14.95 h] 1012/1110 seed28 scripted CONTROL
+[14.95 h] 1013/1110 seed28 scripted T1.0
+[14.95 h] 1014/1110 seed28 scripted T1.5
+[14.96 h] 1015/1110 seed28 scripted ICE-mid-0.6
+[14.96 h] 1016/1110 seed28 scripted ICE-mid
+[14.96 h] 1017/1110 seed28 scripted HIDDEN-ICE-0.6
+[14.96 h] 1018/1110 seed28 scripted HIDDEN-ICE-0.9
+[14.97 h] 1019/1110 seed28 scripted BRIDGE-wide
+[14.97 h] 1020/1110 seed27 base 
+[14.97 h] 1021/1110 seed28 scripted BRIDGE
+[14.97 h] 1022/1110 seed27 scratch ICE-mid
+[14.99 h] 1023/1110 seed27 scratch HIDDEN-ICE-0.9
+[14.99 h] 1024/1110 seed27 scratch ICE-mid-0.6
+[15.02 h] 1025/1110 seed27 scratch HIDDEN-ICE-0.6
+[15.10 h] 1026/1110 seed27 scratch BRIDGE-wide
+[15.13 h] 1027/1110 seed27 forget CONTROL
+[15.14 h] 1028/1110 seed27 scratch BRIDGE
+[15.14 h] 1029/1110 seed27 ft CONTROL
+[15.15 h] 1030/1110 seed27 ft T1.0
+[15.15 h] 1031/1110 seed27 forget T1.0
+[15.16 h] 1032/1110 seed28 base 
+[15.17 h] 1033/1110 seed27 ft T1.5
+[15.18 h] 1034/1110 seed27 forget T1.5
+[15.26 h] 1035/1110 seed27 forget ICE-mid
+[15.27 h] 1036/1110 seed27 ft ICE-mid-0.6
+[15.28 h] 1037/1110 seed27 ft ICE-mid
+[15.29 h] 1038/1110 seed27 forget ICE-mid-0.6
+[15.29 h] 1039/1110 seed27 forget HIDDEN-ICE-0.9
+[15.30 h] 1040/1110 seed27 ft HIDDEN-ICE-0.9
+[15.31 h] 1041/1110 seed27 forget HIDDEN-ICE-0.6
+[15.32 h] 1042/1110 seed27 ft HIDDEN-ICE-0.6
+[15.42 h] 1043/1110 seed27 ft BRIDGE-wide
+[15.48 h] 1044/1110 seed28 forget T1.0
+[15.48 h] 1045/1110 seed28 ft T1.0
+[15.49 h] 1046/1110 seed27 forget BRIDGE-wide
+[15.53 h] 1047/1110 seed27 forget BRIDGE
+[15.55 h] 1048/1110 seed27 ft BRIDGE
+[15.57 h] 1049/1110 seed28 scratch T1.0
+[15.59 h] 1050/1110 seed28 scratch CONTROL
+[15.59 h] 1051/1110 seed28 ft CONTROL
+[15.62 h] 1052/1110 seed28 forget CONTROL
+[15.72 h] 1053/1110 seed28 scratch T1.5
+[15.72 h] 1054/1110 seed28 ft T1.5
+[15.73 h] 1055/1110 seed28 forget T1.5
+[15.83 h] 1056/1110 seed28 ft ICE-mid-0.6
+[15.86 h] 1057/1110 seed28 forget ICE-mid-0.6
+[15.86 h] 1058/1110 seed28 scratch ICE-mid-0.6
+[15.88 h] 1059/1110 seed28 ft ICE-mid
+[15.89 h] 1060/1110 seed28 forget ICE-mid
+[15.90 h] 1061/1110 seed28 scratch ICE-mid
+[16.02 h] 1062/1110 seed28 ft HIDDEN-ICE-0.6
+[16.03 h] 1063/1110 seed28 scratch HIDDEN-ICE-0.6
+[16.04 h] 1064/1110 seed28 forget HIDDEN-ICE-0.6
+[16.11 h] 1065/1110 seed28 ft HIDDEN-ICE-0.9
+[16.14 h] 1066/1110 seed28 scratch BRIDGE-wide
+[16.15 h] 1067/1110 seed29 scripted CONTROL
+[16.15 h] 1068/1110 seed29 scripted T1.0
+[16.15 h] 1069/1110 seed29 scripted T1.5
+[16.15 h] 1070/1110 seed29 scripted ICE-mid-0.6
+[16.15 h] 1071/1110 seed29 scripted ICE-mid
+[16.15 h] 1072/1110 seed28 scratch HIDDEN-ICE-0.9
+[16.15 h] 1073/1110 seed29 scripted HIDDEN-ICE-0.6
+[16.15 h] 1074/1110 seed29 scripted HIDDEN-ICE-0.9
+[16.15 h] 1075/1110 seed29 scripted BRIDGE-wide
+[16.16 h] 1076/1110 seed29 scripted BRIDGE
+[16.18 h] 1077/1110 seed28 forget HIDDEN-ICE-0.9
+[16.19 h] 1078/1110 seed28 ft BRIDGE-wide
+[16.19 h] 1079/1110 seed28 forget BRIDGE-wide
+[16.29 h] 1080/1110 seed29 scratch ICE-mid
+[16.30 h] 1081/1110 seed29 scratch CONTROL
+[16.30 h] 1082/1110 seed29 scratch T1.0
+[16.31 h] 1083/1110 seed28 scratch BRIDGE
+[16.31 h] 1084/1110 seed29 scratch ICE-mid-0.6
+[16.32 h] 1085/1110 seed29 scratch T1.5
+[16.32 h] 1086/1110 seed29 base 
+[16.33 h] 1087/1110 seed28 ft BRIDGE
+[16.33 h] 1088/1110 seed28 forget BRIDGE
+[16.40 h] 1089/1110 seed29 scratch HIDDEN-ICE-0.9
+[16.42 h] 1090/1110 seed29 scratch HIDDEN-ICE-0.6
+[16.46 h] 1091/1110 seed29 forget CONTROL
+[16.47 h] 1092/1110 seed29 scratch BRIDGE-wide
+[16.48 h] 1093/1110 seed29 ft CONTROL
+[16.48 h] 1094/1110 seed29 ft T1.0
+[16.49 h] 1095/1110 seed29 forget T1.0
+[16.49 h] 1096/1110 seed29 ft T1.5
+[16.50 h] 1097/1110 seed29 scratch BRIDGE
+[16.54 h] 1098/1110 seed29 forget T1.5
+[16.57 h] 1099/1110 seed29 ft ICE-mid-0.6
+[16.59 h] 1100/1110 seed29 forget ICE-mid
+[16.60 h] 1101/1110 seed29 forget ICE-mid-0.6
+[16.60 h] 1102/1110 seed29 ft ICE-mid
+[16.61 h] 1103/1110 seed29 ft HIDDEN-ICE-0.9
+[16.61 h] 1104/1110 seed29 forget HIDDEN-ICE-0.9
+[16.62 h] 1105/1110 seed29 forget HIDDEN-ICE-0.6
+[16.63 h] 1106/1110 seed29 ft HIDDEN-ICE-0.6
+[16.71 h] 1107/1110 seed29 ft BRIDGE-wide
+[16.72 h] 1108/1110 seed29 forget BRIDGE-wide
+[16.74 h] 1109/1110 seed29 forget BRIDGE
+[16.75 h] 1110/1110 seed29 ft BRIDGE
+final grid finished in 16.75 h

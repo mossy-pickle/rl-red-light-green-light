@@ -78,6 +78,15 @@ class PhysicsConfig:
     # Identical to "y" on a map without inner walls.
     progress: str = "y"
 
+    # Second-grid options, off by default so the first grid reproduces (NOTES section 7).
+    # r_timeout: reward when time runs out; nonzero also makes a timeout terminal.
+    # late_pace: if > 0, agents observe one bit, "finishing in time now needs an average
+    #   speed above late_pace (m/s)", which doubles the state table.
+    # matched_light: the light depends only on (seed, episode), not on map or mode.
+    r_timeout: float = 0.0
+    late_pace: float = 0.0
+    matched_light: bool = False
+
     # bookkeeping for elimination causes (handoff 8)
     cause_window: float = 0.5           # seconds
 
@@ -92,6 +101,7 @@ class Variant:
     ice_band: Optional[Tuple[float, float]] = None
     ice_drag: float = 1.0
     ice_brake: float = 0.9
+    ice_hidden: bool = False            # agents are not told they are on ice
     bridge: bool = False
     bridge_y: Tuple[float, float] = (14.0, 16.0)
     bridge_gap_half: float = 1.5        # opening is |x| <= 1.5 (3 units)
@@ -129,7 +139,12 @@ VARIANTS = (
     Variant("ICE+BRIDGE", "both", ice_band=(12.0, 18.0), bridge=True),
 )
 GRID_VARIANTS = (CONTROL,) + VARIANTS
-VARIANT_BY_NAME = {v.name: v for v in (BASE,) + GRID_VARIANTS}
+# Same ice as ICE-mid-0.6, but the surface flag stays 0: old experience is now wrong.
+EXTRA_VARIANTS = (
+    Variant("HIDDEN-ICE-0.6", "dynamics", ice_band=(12.0, 18.0), ice_brake=0.6, ice_hidden=True),
+    Variant("HIDDEN-ICE-0.9", "dynamics", ice_band=(12.0, 18.0), ice_brake=0.9, ice_hidden=True),
+)
+VARIANT_BY_NAME = {v.name: v for v in (BASE,) + GRID_VARIANTS + EXTRA_VARIANTS}
 
 
 # ------------------------------------------------------------------- agents
@@ -184,6 +199,8 @@ class ProtocolConfig:
     scripted_episodes: int = 100
     tscript_episodes: int = 200
     checkpoint_every: int = 100
+    exam_every: int = 0                 # > 0: frozen exam before training and every N episodes
+    exam_episodes: int = 20
     recover_window: int = 25
     recover_frac: float = 0.9
     replay_seed: int = 0                # seed whose episodes are recorded for the video

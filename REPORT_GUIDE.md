@@ -1,107 +1,108 @@
 # Report guide: main results, where they live, which figures to use
 
-All numbers: 30 seeds, 800 base episodes, 800 fine-tune and 800 from-scratch episodes per
-variant. "Final" = finish rate over the last 100 episodes, written Q-learning / Dyna-Q.
+The report uses the **final grid** (`results_final/`): 30 seeds, 3,000 base episodes, then
+3,000 episodes on each of 9 maps in three modes (transfer, transfer with Dyna-Q's model
+wiped, from scratch). Every score is a frozen exam (learning and exploration off, the same
+fixed light for every run), written Q-learning / Dyna-Q. "End" = mean of the last three
+exams (episodes 2,500–3,000). The first grid (`results/`) is kept for the Methods story:
+it is why the game was changed.
 
 ## Where the results live
 
 | what | where |
 |---|---|
-| One row per seed × variant × team × mode (recovery, final level, AUC, causes, model error) | `results/summary.csv` |
-| Per-episode logs (finish rate, light means, ε, …) | `results/seed{s}/{variant}/{ft,scratch}/log.csv`, `results/seed{s}/base/log.csv` |
-| Results table and hypothesis verdicts | `README.md`, "Results" |
-| Deviations from the proposal, caveats, added variants, chicane pilot | `NOTES.md` §1–6 |
-| Figures (report) / same figures, dark theme (slides) | `results/figures/`, `results/figures_dark/` |
-| Chicane pilot (34 runs) | `results/pilot_chicane/summary.txt` |
-| First grid (9 variants, 400 fine-tune episodes) | `results_v1_straight/` |
-| Grid run log, wall-clock | `results/grid_log.txt` |
+| Every comparison, with p-values | `results_final/analysis/report.txt` |
+| One row per seed × map × mode × team × measure | `results_final/analysis/scores.csv` |
+| Exam scores of each run (every 250 episodes) | `results_final/seed{s}/{map}/{ft,forget,scratch}/exam.csv`, `.../base/exam.csv` |
+| Cross exams (trained on one map, tested on another), scripted on the exam | `results_final/analysis/cross.csv`, `scripted_exam.csv` |
+| Results table and hypothesis verdicts | `README.md`, "Results: final grid" |
+| Design of the final grid, its results, why the game changed | `NOTES.md` §7 (pilot), §8 (final grid) |
+| Older design choices and caveats (learnability, light drift, bridges) | `NOTES.md` §1–6 |
+| Figures | `results_final/analysis/fig_*.png`; field diagram `results/figures/fig1_field.png` |
+| Grid run log | `results_final/grid_log.txt` |
 
-Regenerate figures and the summary with `.venv/bin/python -m rlgl.analyze` (add `--dark`).
+Rerun with `.venv/bin/python -m rlgl.analyze_final` (about 15 s; the cross exams are cached).
 
 ## Main results
 
-"Dyna − Q" below is the paired difference in mean finish rate over all 800 fine-tune
-episodes; p from a sign-flip permutation test over 30 seeds (README table).
+p-values: paired sign-flip permutation tests over the 30 seeds.
 
-1. **Both learners learn the base game, with a long tail of failed seeds.** Mean 0.53 /
-   0.57 (median 0.69 / 0.64), no significant difference (p = 0.13). 8 Q-learning and 4
-   Dyna-Q seeds stay below 0.2, because their light drifted to little green time (NOTES §3).
-   Scripted: 100%.
-   *Fig 2; README base table.*
-2. **Transfer beats learning from scratch (H3 supported).** Higher 800-episode average on
-   every learnable variant, on 26–30 of 30 seeds (18–19 on T1.0). Q-learning transfer
-   also ends higher everywhere; Dyna-Q scratch catches up by episode 800 on the time limits
-   (n.s.). The 5-seed "negative transfer" hint did not hold up. *Fig 8, fig 4, fig 3.*
-3. **Time limits: H1 supported for tight limits, reversed for loose ones.** Dyna − Q:
-   +0.20 at T1.0, +0.18 at T1.25, +0.05 at T1.5 (n.s.), −0.10 on CONTROL (2.0×), −0.15 at
-   T3.0; recovery on the 19 well-trained seeds shows the same crossover (595 vs 772 at T1.0,
-   222 vs 91 on CONTROL). The reason is speed carried over from base training: Dyna-Q's agents finish the
-   base game in 44 s on average, Q-learning's in 56 s, and the T1.0 limit is 43 s. In the
-   first 25 episodes of T1.0 Q-learning finishes 0.00 (timeouts), Dyna-Q 0.21.
-   *Fig 5 (clean crossover), fig 7 grey bars.*
-4. **Ice: graded difficulty; H2 holds for final level only.** Finals at slipperiness 0.5
-   / 0.6 / 0.7 / 0.9: Q-learning 0.61, 0.70, 0.49, 0.23; Dyna-Q 0.57, 0.56, 0.38, 0.24.
-   Q-learning ends higher at 0.6 and 0.7 (p < 0.001), but the 800-episode averages are
-   equal; Dyna-Q plateaus lower, as it also does on the unchanged CONTROL game (0.83 vs
-   0.67). *Fig 9, fig 3, fig 7.*
-5. **Learners beat the scripted policy only on slippery ice (H4).** 0.38–0.49 vs 0.08 at
-   0.7; 0.23–0.24 vs 0.01 at 0.9; 0.19–0.22 vs 0.00 on ICE-early. *Fig 9 grey line.*
-6. **Bridges are not learned.** From scratch: 0.00 on all 30 seeds for both bridges. After
-   fine-tuning: 0.22–0.24 (wide) and 0.09 (narrow), all from inner lanes; in greedy
-   episodes no outer-lane agent crosses on any seed. Scripted: 100%. *Fig 3, fig 4,
-   NOTES §5.*
-7. **Light drift drives much of the seed variance.** Finish rate correlates with the share
-   of green time (+0.83 on the base game). Teams that fall to 0 late in training are those
-   whose light turned harsh. Dyna − Q is paired within a game; map-to-map and transfer vs
-   scratch comparisons are not matched for light. *NOTES §3; results/pilot_horizon/drift.txt.*
-8. **Dyna-Q's model error shows no "stale model" effect**: lower on ice and bridges than on
-   CONTROL. **Collisions barely matter.** *Fig 6, fig 7.*
+1. **Both learners learn the base game.** End 0.69 / 0.61 (difference p 0.06); only 2
+   Q-learning seeds end below 0.3 (8 of 30 in the first grid, where the light drifted
+   differently in every run). The scripted agent scores 1.00 on the same exam.
+2. **Transfer beats learning from scratch on every map (H3 supported).** Ahead at the start
+   and over the phase everywhere (p < 0.001). Dyna-Q learns much faster than Q-learning from
+   scratch (0.25 vs 0.06 on CONTROL at episode 500), the classic benefit of planning, and
+   catches up with transfer on CONTROL and T1.0 by episode 3,000. *fig_exam_curves,
+   fig_transfer_gain.*
+3. **Reward change (H1 not supported).** On T1.0, Dyna-Q gains more from training on the
+   map (adaptation +0.19 vs +0.10, difference p 0.008) but starts lower and gets back to 90%
+   of its base score on fewer seeds (33% vs 57%, p 0.03). T1.5 has nothing to learn for
+   either learner. *fig_adaptation; report "RECOVERY SPEED".*
+4. **Dynamics and geometry changes (H2: outcome yes, mechanism no).** Dyna-Q recovers on 0%
+   of seeds on both 0.9 ice maps and BRIDGE-wide (Q-learning 23–37%), and Q-learning adapts
+   more on three of the four ice maps. But keeping Dyna-Q's old model beats wiping it on 8 of
+   9 maps (+0.01 to +0.11) and never hurts: largest where the old experience still fits
+   (T1.5 +0.11, hidden ice 0.6 +0.09, CONTROL +0.08), smallest on the 0.9 ice maps
+   (+0.01 / +0.03). A wrong model helps less but does not hurt. *fig_model_kept.*
+5. **Dyna-Q's deficit is general, not caused by the change.** It is behind even on the
+   unchanged CONTROL game (−0.15) and is caught more (0.43 vs 0.22; 0.90 vs 0.71 on 0.9
+   ice): a faster, riskier policy. Likely cause (not tested directly): the state does not
+   record how long the light has been green, so planning replays the switch to red as random
+   and favours walking, which costs most where stopping is hard.
+6. **The scripted baseline wins (H4 not supported).** On the exam it scores 1.00 on the
+   base game, CONTROL, T1.5 and both bridges, 0.80 on the 0.6 ice maps, 0.49 on T1.0. The
+   learners beat it only on the 0.9 ice maps (0.23 / 0.08 vs 0.01).
+7. **Bridges.** BRIDGE-wide outer lanes: 0.27 / 0.09 (Q-learning better, p < 0.001); from
+   scratch 0.06 / 0.09. BRIDGE (3 m) fails for both (outer lanes ≤ 0.05).
 
 ## Figures for the report
 
 | section | figure | shows |
 |---|---|---|
-| Setup | **fig 1** `fig1_field.png` | field, ice bands, bridge gaps, start lanes |
-| Setup | table (make from README) | variant list with kind and parameter |
-| Base training | **fig 2** `fig2_base_training.png` | learning curves vs scripted, result 1 |
-| Transfer (H3) | **fig 8** `fig8_transfer_gain.png` | transfer − scratch per variant, result 2 |
-| Recovery overview | **fig 4** `fig4_recovery_bars.png` | episodes to recover + DNR counts, all variants |
-| Reward change (H1) | **fig 5** `fig5_time_sweep.png` | recovery vs time limit, result 3 |
-| Dynamics change (H2, H4) | **fig 9** `fig9_ice_sweep.png` | recovery and final level vs slipperiness, results 4–5 |
-| Why agents fail | **fig 7** `fig7_elim_cause.png` | timeouts on T1.0/T1.25, sliding on ice, results 3–4, 8 |
-| Mechanism (H2) | fig 6 `fig6_model_error.png` | model error, result 7 (could go to appendix) |
-| Appendix | fig 3 `fig3_finetune_grid.png` | every learning curve, solid vs dotted |
-| Limitations | table from NOTES §5 | chicane pilot, result 6 |
+| Setup | `results/figures/fig1_field.png` | field, ice band, bridge gaps, start lanes (hidden ice = same band) |
+| Setup | table (make from README) | the 9 maps, the 3 modes |
+| Main result | **`fig_exam_curves.png`** | every map: transfer / wiped model / scratch, both learners, results 2–7 |
+| Transfer (H3) | `fig_transfer_gain.png` | transfer − scratch per map, result 2 |
+| Adaptation (H1, H2) | `fig_adaptation.png` | trained on the map − trained on CONTROL, results 3–4 |
+| Mechanism (H2) | **`fig_model_kept.png`** | Dyna-Q model kept − wiped; Q-learning = control, result 4 |
+| Results table | README "Results: final grid" | start, end, adaptation, recovery, model test, scripted |
 
-Main text needs fig 1, 2, 4, 5, 8, 9 and 7 plus the results table; fig 3 and fig 6 can sit
-in an appendix. Use `figures_dark/` for slides.
+Not yet made (optional): base-training curves for the final grid, and a scripted line on
+the exam curves.
 
 ## Changes from the proposal (state these in the methods)
 
 | | proposal | final experiment | why |
 |---|---|---|---|
 | Seeds | 5 | 30 | 5 seeds could not settle the small Q vs Dyna gaps |
-| Fine-tune / scratch episodes | 400 | 800 | 400 left ice and bridges near 0; ε still restarts at 0.1 and decays over 40% (320 episodes) |
-| Variants | 9 | 14: + CONTROL, ice slipperiness 0.5 / 0.6 / 0.7, BRIDGE-wide (9 m gap) | CONTROL separates "new training phase" from "changed game"; the rest give graded difficulty |
-| Runs | 95 | 870 (30 × (1 base + 14 fine-tune + 14 scratch)) | |
-| Elimination speed | > 0.1 | > 0.3, all phases | 0.1 needs ~3,000 base episodes; 0.3 only in base broke every fine-tune (NOTES §1) |
+| Episodes | 800 base + 400 fine-tune | 3,000 base + 3,000 fine-tune / scratch | shorter runs left many seeds and the harder maps unlearned (NOTES §6–7) |
+| Light | durations drift (random walk) | same drift, but every run of a seed sees the same light sequence | unmatched drift drove most seed variance and made map comparisons unfair (NOTES §3) |
+| Time-out | unstated | −100 and the episode ends; one "behind schedule" bit in the state | without them the time-limit maps had nothing to learn (NOTES §7) |
+| Progress reward | +1 per new cell forward | +1 per new cell along the path to the gap (same as forward off the bridges) | rewards bridge agents for moving to the gap (NOTES §6) |
+| Maps | 9 | CONTROL, T1.0, T1.5, ice 0.6 / 0.9 visible and hidden, BRIDGE-wide (9 m), BRIDGE (3 m) | CONTROL separates "new phase" from "changed game"; hidden ice makes Dyna-Q's model wrong |
+| Modes | transfer, scratch | + transfer with Dyna-Q's model wiped | a direct test of H2's mechanism |
+| Bridge transfer | — | strafe starts at the learned walking values | without it the bridge is not learned (NOTES §6–7) |
+| Measurement | training finish rate | frozen exams every 250 episodes, fixed light; recovery = first exam ≥ 90% of base score | separates what was learned from exploration and light luck |
+| Elimination speed | > 0.1 | > 0.3 | 0.1 is not learnable in budget (NOTES §1) |
 | Exploration | ε-greedy | ε-greedy, random actions only when the noisy doll angle reads > 120° | uniform exploration never finished a game (NOTES §1) |
 | Initial Q-values | unstated | −6 | at 0, untried moves look better than standing still on red |
-| Braking | walk 0.2 s, run 0.5 s | walk 0.07 s, run 0.13 s (factor 0.5 / 0.8 per step) | handoff option (b); the doll gives 4 safe steps (0.13 s) |
-| Scripted baseline | walk when doll angle crosses 90° | threshold tuned to 150° (fastest with ≥ 95% finishes); steers to bridge gaps | at 90° it reacts too late and dies |
-| Timeout | unstated | no −100; treated as truncation | the proposal lists −100 only for elimination |
-| Observation | includes teammate offset | logged, not in the tabular state | handoff §5: keeps the table at 21,600 states |
-| Recovery metric | 25-ep finish rate ≥ 0.9 × base | same, but only on the 19 seeds where both learners reach base ≥ 0.5 | weak seeds "recover" instantly |
-| Added metrics | — | final level, 800-episode average, transfer gain, paired permutation tests | |
+| Scripted baseline | walk when doll angle crosses 90° | threshold tuned to 150°; steers to bridge gaps | at 90° it reacts too late |
+| Observation | includes teammate offset | not in the tabular state | keeps the table small (handoff §5) |
 
 ## Caveats to state in the report
 
-* Base training fails on 8 / 4 of 30 seeds. Recovery (table, figs 3, 4, 5, 9) uses only
-  the 19 seeds where both learners reach base level ≥ 0.5; state this in the methods.
-  Final level and the 800-episode average use all 30 seeds.
-* Error bars in the figures are ± 1 std over 30 seeds, not confidence intervals.
-* The ice sweep and BRIDGE-wide were added after the first grid left all ice and bridge
-  variants near 0 (NOTES §4).
-* fig 6 covers CONTROL, T1.5, ICE-mid, BRIDGE and ICE+BRIDGE only; fig 3 has no CONTROL
-  panel.
-* Greedy clips (`--greedy`) are single illustrative episodes, not evidence (NOTES §3).
+* Wiping Dyna-Q's model is disruptive in its own right (0.61 → 0.45 on CONTROL right
+  after), so the model test compares "old model" with "almost no model", not with a perfect
+  fresh start.
+* Dyna-Q's logged model error does not separate the maps, so it is not evidence of which
+  model was wrong.
+* On the bridges agents can bump into each other, so Q-learning differs slightly between
+  the kept and wiped runs there; off the bridges it is identical.
+* The bridge head start is given only to transferred agents (scratch has no walking values
+  to copy).
+* Exams use 20 episodes (100 agent-episodes per team) every 250 episodes, so recovery has a
+  resolution of 250 episodes.
+* Error bands in the figures are ± 1 standard error over 30 seeds.
+* The "Dyna-Q is more aggressive" explanation is supported by caught rates and crossing
+  times but was not isolated by an experiment (future work: fewer planning steps).

@@ -8,3 +8,7 @@ __pycache__/
 # Rendered clips. Regenerate with cinema.render_run.
 results/clips/
 *.mp4
+
+# final grid: per-episode training logs (443 MB); exam.csv files hold the scores
+results_final/**/log.csv
+results_final/clips/

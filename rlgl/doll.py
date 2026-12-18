@@ -8,7 +8,35 @@ yaw = 0 deg means it faces the field (RED). It turns at a constant rate,
 true yaw is below 90 deg, so the first ~0.15 s of every red light is safe.
 """
 
+import numpy as np
+
 GREEN, RED = 0, 1
+
+
+class LightSchedule:
+    """The light as a fixed function of (seed, episode number).
+
+    Without it, the doll draws from one stream shared by the whole phase, so the
+    light depends on the phase tag and on how long earlier episodes lasted. With it,
+    episode k of a seed has the same light on every map and in every mode. drift=False
+    keeps the means at their start values (the exams)."""
+
+    def __init__(self, phys, key, drift=True):
+        self.p, self.key, self.drift = phys, list(key), drift
+        self.walk = np.random.default_rng(self.key + [1])
+        self.mus = [(phys.green_mu0, phys.red_mu0)]
+
+    def means(self, k):
+        if not self.drift:
+            return self.mus[0]
+        (lo, hi), s = self.p.mu_clip, self.p.mu_drift_sigma
+        while len(self.mus) <= k:
+            self.mus.append(tuple(min(hi, max(lo, m + s * self.walk.standard_normal()))
+                                  for m in self.mus[-1]))
+        return self.mus[k]
+
+    def durations_rng(self, k):
+        return np.random.default_rng(self.key + [2, k])
 
 
 class Doll:

@@ -1,0 +1,113 @@
+Final grid, 30 whole seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+Scores are exam finish rates. Each line: mean over seeds of the paired difference, sign-flip p, * = p < 0.05.
+
+BASE GAME (last 3 exams)
+  Q-learning  0.69 (seeds below 0.3: 2)
+  Dyna-Q      0.61 (seeds below 0.3: 0)
+  Dyna-Q minus Q-learning -0.074 (p 0.064) 
+  caught: Q 0.30, D 0.38
+
+TRANSFER vs FROM SCRATCH (ft minus scratch)
+  map             team         ft start scr start  start gain            whole-phase gain      end gain              
+  CONTROL         Q-learning       0.75      0.00  +0.745 (p 0.000)*     +0.316 (p 0.000)*     +0.148 (p 0.000)*     
+  CONTROL         Dyna-Q           0.61      0.00  +0.612 (p 0.000)*     +0.147 (p 0.000)*     +0.008 (p 0.870)      
+  T1.0            Q-learning       0.19      0.00  +0.194 (p 0.000)*     +0.265 (p 0.000)*     +0.202 (p 0.000)*     
+  T1.0            Dyna-Q           0.16      0.00  +0.160 (p 0.000)*     +0.092 (p 0.000)*     +0.022 (p 0.250)      
+  T1.5            Q-learning       0.61      0.00  +0.612 (p 0.000)*     +0.278 (p 0.000)*     +0.124 (p 0.000)*     
+  T1.5            Dyna-Q           0.58      0.00  +0.582 (p 0.000)*     +0.181 (p 0.000)*     +0.077 (p 0.015)*     
+  ICE-mid-0.6     Q-learning       0.00      0.00  +0.002 (p 0.063)      +0.206 (p 0.000)*     +0.091 (p 0.000)*     
+  ICE-mid-0.6     Dyna-Q           0.00      0.00  +0.001 (p 0.500)      +0.119 (p 0.000)*     +0.044 (p 0.207)      
+  ICE-mid         Q-learning       0.08      0.00  +0.077 (p 0.000)*     +0.092 (p 0.000)*     +0.041 (p 0.017)*     
+  ICE-mid         Dyna-Q           0.04      0.00  +0.044 (p 0.000)*     +0.044 (p 0.000)*     +0.028 (p 0.001)*     
+  HIDDEN-ICE-0.6  Q-learning       0.62      0.00  +0.624 (p 0.000)*     +0.265 (p 0.000)*     +0.109 (p 0.000)*     
+  HIDDEN-ICE-0.6  Dyna-Q           0.49      0.00  +0.486 (p 0.000)*     +0.190 (p 0.000)*     +0.106 (p 0.000)*     
+  HIDDEN-ICE-0.9  Q-learning       0.05      0.00  +0.053 (p 0.000)*     +0.104 (p 0.000)*     +0.044 (p 0.000)*     
+  HIDDEN-ICE-0.9  Dyna-Q           0.07      0.00  +0.065 (p 0.000)*     +0.070 (p 0.000)*     +0.037 (p 0.001)*     
+  BRIDGE-wide     Q-learning       0.34      0.00  +0.341 (p 0.000)*     +0.254 (p 0.000)*     +0.224 (p 0.000)*     
+  BRIDGE-wide     Dyna-Q           0.31      0.00  +0.308 (p 0.000)*     +0.116 (p 0.000)*     +0.079 (p 0.000)*     
+  BRIDGE          Q-learning       0.11      0.00  +0.113 (p 0.000)*     +0.123 (p 0.000)*     +0.141 (p 0.000)*     
+  BRIDGE          Dyna-Q           0.11      0.00  +0.107 (p 0.000)*     +0.055 (p 0.000)*     +0.036 (p 0.000)*     
+
+ADAPTATION: trained on the map minus trained on CONTROL, tested on the map (40 exam episodes)
+  T1.0            Q-learning  0.37 vs 0.27: +0.096 (p 0.013)*
+  T1.0            Dyna-Q      0.39 vs 0.20: +0.189 (p 0.000)*
+  T1.5            Q-learning  0.67 vs 0.69: -0.014 (p 0.408) 
+  T1.5            Dyna-Q      0.58 vs 0.57: +0.015 (p 0.251) 
+  ICE-mid-0.6     Q-learning  0.63 vs 0.00: +0.631 (p 0.000)*
+  ICE-mid-0.6     Dyna-Q      0.48 vs 0.00: +0.484 (p 0.000)*
+  ICE-mid         Q-learning  0.24 vs 0.09: +0.152 (p 0.001)*
+  ICE-mid         Dyna-Q      0.09 vs 0.04: +0.044 (p 0.001)*
+  HIDDEN-ICE-0.6  Q-learning  0.67 vs 0.71: -0.040 (p 0.298) 
+  HIDDEN-ICE-0.6  Dyna-Q      0.53 vs 0.48: +0.054 (p 0.002)*
+  HIDDEN-ICE-0.9  Q-learning  0.25 vs 0.05: +0.198 (p 0.000)*
+  HIDDEN-ICE-0.9  Dyna-Q      0.10 vs 0.06: +0.040 (p 0.000)*
+  BRIDGE-wide     Q-learning  0.36 vs 0.31: +0.047 (p 0.310) 
+  BRIDGE-wide     Dyna-Q      0.23 vs 0.15: +0.072 (p 0.000)*
+  BRIDGE          Q-learning  0.21 vs 0.10: +0.110 (p 0.000)*
+  BRIDGE          Dyna-Q      0.13 vs 0.06: +0.074 (p 0.000)*
+  Dyna-Q minus Q-learning in adaptation:
+  T1.0            +0.093 (p 0.008)*
+  T1.5            +0.029 (p 0.193) 
+  ICE-mid-0.6     -0.147 (p 0.003)*
+  ICE-mid         -0.108 (p 0.019)*
+  HIDDEN-ICE-0.6  +0.094 (p 0.029)*
+  HIDDEN-ICE-0.9  -0.158 (p 0.000)*
+  BRIDGE-wide     +0.025 (p 0.576) 
+  BRIDGE          -0.036 (p 0.127) 
+
+DYNA-Q MODEL KEPT minus FORGOTTEN (H2: an outdated model should hurt)
+  map             exams 250-750         whole phase           last 3                Q-learning, whole phase (control)
+  CONTROL         +0.123 (p 0.000)*     +0.075 (p 0.000)*     +0.058 (p 0.009)*     +0.000 (p 1.000)  identical
+  T1.0            +0.081 (p 0.000)*     +0.063 (p 0.000)*     +0.057 (p 0.000)*     +0.000 (p 1.000)  identical
+  T1.5            +0.159 (p 0.000)*     +0.114 (p 0.000)*     +0.099 (p 0.000)*     +0.000 (p 1.000)  identical
+  ICE-mid-0.6     +0.073 (p 0.000)*     +0.041 (p 0.007)*     +0.035 (p 0.119)      +0.000 (p 1.000)  identical
+  ICE-mid         +0.011 (p 0.081)      +0.013 (p 0.002)*     +0.008 (p 0.258)      +0.000 (p 1.000)  identical
+  HIDDEN-ICE-0.6  +0.129 (p 0.000)*     +0.089 (p 0.000)*     +0.077 (p 0.000)*     +0.000 (p 1.000)  identical
+  HIDDEN-ICE-0.9  +0.025 (p 0.004)*     +0.032 (p 0.000)*     +0.028 (p 0.003)*     +0.000 (p 1.000)  identical
+  BRIDGE-wide     +0.064 (p 0.000)*     +0.036 (p 0.000)*     +0.021 (p 0.065)      -0.006 (p 0.421) 
+  BRIDGE          +0.014 (p 0.015)*     -0.000 (p 0.968)      -0.016 (p 0.110)      -0.003 (p 0.611) 
+
+DYNA-Q minus Q-LEARNING (H1), transfer runs
+  map             start                 whole phase           last 3                caught Q / D (last 3)
+  base            +0.000 (p 1.000)      +0.055 (p 0.093)      -0.074 (p 0.064)      0.30 / 0.38
+  CONTROL         -0.134 (p 0.002)*     -0.148 (p 0.000)*     -0.205 (p 0.000)*     0.22 / 0.43
+  T1.0            -0.034 (p 0.171)      -0.007 (p 0.846)      +0.022 (p 0.625)      0.40 / 0.47
+  T1.5            -0.031 (p 0.545)      -0.058 (p 0.189)      -0.089 (p 0.100)      0.29 / 0.41
+  ICE-mid-0.6     -0.001 (p 0.376)      -0.069 (p 0.043)*     -0.152 (p 0.003)*     0.37 / 0.53
+  ICE-mid         -0.034 (p 0.000)*     -0.099 (p 0.000)*     -0.148 (p 0.000)*     0.72 / 0.91
+  HIDDEN-ICE-0.6  -0.138 (p 0.001)*     -0.077 (p 0.017)*     -0.141 (p 0.002)*     0.31 / 0.47
+  HIDDEN-ICE-0.9  +0.012 (p 0.248)      -0.085 (p 0.000)*     -0.143 (p 0.000)*     0.71 / 0.90
+  BRIDGE-wide     -0.033 (p 0.165)      -0.104 (p 0.000)*     -0.126 (p 0.001)*     0.61 / 0.73
+  BRIDGE          -0.006 (p 0.548)      -0.048 (p 0.000)*     -0.079 (p 0.000)*     0.73 / 0.78
+
+RECOVERY SPEED (proposal's measure): episodes until the exam score reaches 90% of the team's own final base score
+  exams every 250 episodes; D minus Q uses 3,250 for 'not by 3,000' (negative = Dyna-Q faster)
+  CONTROL         Q 100% recover, median     0 | D 100% recover, median     0 | D minus Q     +0 (p 1.000)  | scratch: Q 77%, D 80% recover
+  T1.0            Q  57% recover, median  2625 | D  33% recover, median >3000 | D minus Q   +575 (p 0.034)* | scratch: Q 7%, D 30% recover
+  T1.5            Q  90% recover, median     0 | D  97% recover, median     0 | D minus Q   -258 (p 0.281)  | scratch: Q 70%, D 77% recover
+  ICE-mid-0.6     Q  73% recover, median  1375 | D  63% recover, median  2000 | D minus Q   +267 (p 0.219)  | scratch: Q 60%, D 53% recover
+  ICE-mid         Q  23% recover, median >3000 | D   0% recover, median >3000 | D minus Q   +325 (p 0.016)* | scratch: Q 7%, D 0% recover
+  HIDDEN-ICE-0.6  Q  93% recover, median   375 | D  90% recover, median   500 | D minus Q   +275 (p 0.313)  | scratch: Q 67%, D 60% recover
+  HIDDEN-ICE-0.9  Q  27% recover, median >3000 | D   0% recover, median >3000 | D minus Q   +325 (p 0.008)* | scratch: Q 10%, D 0% recover
+  BRIDGE-wide     Q  37% recover, median >3000 | D   0% recover, median >3000 | D minus Q   +450 (p 0.001)* | scratch: Q 0%, D 0% recover
+  BRIDGE          Q   3% recover, median >3000 | D   0% recover, median >3000 | D minus Q    +17 (p 1.000)  | scratch: Q 0%, D 0% recover
+
+SCRIPTED AGENT ON THE EXAM LIGHT (100 episodes) vs the learners' final exams (last 3)
+  base            scripted 1.00 (caught 0.00) | Q 0.69  D 0.61 | higher: scripted
+  CONTROL         scripted 1.00 (caught 0.00) | Q 0.78  D 0.57 | higher: scripted
+  T1.0            scripted 0.49 (caught 0.00) | Q 0.34  D 0.36 | higher: scripted
+  T1.5            scripted 1.00 (caught 0.00) | Q 0.67  D 0.58 | higher: scripted
+  ICE-mid-0.6     scripted 0.80 (caught 0.20) | Q 0.62  D 0.47 | higher: scripted
+  ICE-mid         scripted 0.01 (caught 0.99) | Q 0.23  D 0.08 | higher: learners
+  HIDDEN-ICE-0.6  scripted 0.80 (caught 0.20) | Q 0.67  D 0.53 | higher: scripted
+  HIDDEN-ICE-0.9  scripted 0.01 (caught 0.99) | Q 0.24  D 0.10 | higher: learners
+  BRIDGE-wide     scripted 1.00 (caught 0.00) | Q 0.35  D 0.23 | higher: scripted
+  BRIDGE          scripted 1.00 (caught 0.00) | Q 0.20  D 0.12 | higher: scripted
+
+BRIDGES: outer-lane finish rate, last 3 exams
+  BRIDGE-wide transfer                   Q 0.27  D 0.09  Q minus D +0.176 (p 0.000)*
+  BRIDGE-wide transfer, model forgotten  Q 0.31  D 0.14  Q minus D +0.171 (p 0.000)*
+  BRIDGE-wide from scratch               Q 0.06  D 0.09  Q minus D -0.030 (p 0.058) 
+  BRIDGE      transfer                   Q 0.01  D 0.01  Q minus D +0.005 (p 0.265) 
+  BRIDGE      transfer, model forgotten  Q 0.01  D 0.05  Q minus D -0.039 (p 0.000)*
+  BRIDGE      from scratch               Q 0.00  D 0.02  Q minus D -0.021 (p 0.000)*

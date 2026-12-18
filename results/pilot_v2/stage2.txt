@@ -1,0 +1,92 @@
+[   449s] ('penalty_late', 0, 'ICE-mid-0.6/forget')
+[   450s] ('penalty_late', 0, 'ICE-mid-0.6/ft')
+[   454s] ('penalty_late', 1, 'HIDDEN-ICE-0.6/ft')
+[   464s] ('penalty_late', 0, 'HIDDEN-ICE-0.6/ft')
+[   468s] ('penalty_late', 1, 'ICE-mid-0.6/ft')
+[   471s] ('penalty_late', 0, 'HIDDEN-ICE-0.6/forget')
+[   490s] ('penalty_late', 1, 'ICE-mid-0.6/forget')
+[   491s] ('penalty_late', 0, 'T1.5/ft')
+[   713s] ('penalty_late', 0, 'BRIDGE-wide/ft')
+[   925s] ('penalty_late', 2, 'ICE-mid-0.6/ft')
+[   926s] ('penalty_late', 2, 'ICE-mid-0.6/forget')
+[   938s] ('penalty_late', 2, 'HIDDEN-ICE-0.6/ft')
+[   955s] ('penalty_late', 2, 'HIDDEN-ICE-0.6/forget')
+[   965s] ('penalty_late', 1, 'T1.5/ft')
+[   974s] ('penalty_late', 1, 'HIDDEN-ICE-0.6/forget')
+[  1158s] ('penalty_late', 1, 'BRIDGE-wide/ft')
+[  1162s] ('penalty_late', 2, 'T1.5/ft')
+[  1189s] ('penalty_late', 2, 'BRIDGE-wide/ft')
+[  1698s] ('penalty_late', 4, 'ICE-mid-0.6/ft')
+[  1705s] ('penalty_late', 3, 'ICE-mid-0.6/ft')
+[  1716s] ('penalty_late', 3, 'HIDDEN-ICE-0.6/ft')
+[  1719s] ('penalty_late', 4, 'ICE-mid-0.6/forget')
+[  1723s] ('penalty_late', 3, 'T1.5/ft')
+[  1746s] ('penalty_late', 4, 'HIDDEN-ICE-0.6/ft')
+[  1750s] ('penalty_late', 3, 'ICE-mid-0.6/forget')
+[  1774s] ('penalty_late', 3, 'HIDDEN-ICE-0.6/forget')
+[  1854s] ('penalty_late', 3, 'BRIDGE-wide/ft')
+[  2183s] ('penalty_late', 5, 'ICE-mid-0.6/forget')
+[  2207s] ('penalty_late', 5, 'ICE-mid-0.6/ft')
+[  2226s] ('penalty_late', 5, 'HIDDEN-ICE-0.6/forget')
+[  2240s] ('penalty_late', 5, 'HIDDEN-ICE-0.6/ft')
+[  2251s] ('penalty_late', 4, 'HIDDEN-ICE-0.6/forget')
+[  2303s] ('penalty_late', 4, 'T1.5/ft')
+[  2373s] ('penalty_late', 5, 'T1.5/ft')
+[  2494s] ('penalty_late', 4, 'BRIDGE-wide/ft')
+[  2497s] ('penalty_late', 5, 'BRIDGE-wide/ft')
+[  2840s] ('penalty_late', 7, 'ICE-mid-0.6/ft')
+[  2957s] ('penalty_late', 7, 'ICE-mid-0.6/forget')
+[  2993s] ('penalty_late', 7, 'HIDDEN-ICE-0.6/ft')
+[  3067s] ('penalty_late', 6, 'ICE-mid-0.6/ft')
+[  3071s] ('penalty_late', 6, 'T1.5/ft')
+[  3084s] ('penalty_late', 6, 'HIDDEN-ICE-0.6/ft')
+[  3113s] ('penalty_late', 6, 'BRIDGE-wide/ft')
+[  3235s] ('penalty_late', 6, 'ICE-mid-0.6/forget')
+[  3263s] ('penalty_late', 7, 'HIDDEN-ICE-0.6/forget')
+[  3264s] ('penalty_late', 6, 'HIDDEN-ICE-0.6/forget')
+[  3351s] ('penalty_late', 7, 'T1.5/ft')
+[  3421s] ('penalty_late', 7, 'BRIDGE-wide/ft')
+finished in 57.0 min
+
+EXAM CURVES (episodes 0, 250, ... 3000), mean of 8 seeds
+  CONTROL/ft            Q [0.74, 0.75, 0.66, 0.72, 0.75, 0.7, 0.73, 0.74, 0.69, 0.69, 0.68, 0.67, 0.78] mean 0.71
+  CONTROL/ft            D [0.6, 0.62, 0.57, 0.61, 0.56, 0.57, 0.6, 0.64, 0.58, 0.59, 0.58, 0.57, 0.52] mean 0.58
+  ICE-mid-0.6/ft        Q [0.0, 0.1, 0.32, 0.42, 0.44, 0.53, 0.56, 0.58, 0.57, 0.59, 0.58, 0.6, 0.54] mean 0.49
+  ICE-mid-0.6/ft        D [0.0, 0.25, 0.36, 0.42, 0.43, 0.38, 0.37, 0.43, 0.48, 0.44, 0.46, 0.43, 0.45] mean 0.41
+  ICE-mid-0.6/forget    Q [0.0, 0.1, 0.32, 0.42, 0.44, 0.53, 0.56, 0.58, 0.57, 0.59, 0.58, 0.6, 0.54] mean 0.49
+  ICE-mid-0.6/forget    D [0.0, 0.21, 0.32, 0.38, 0.4, 0.42, 0.46, 0.5, 0.43, 0.48, 0.45, 0.45, 0.5] mean 0.42
+  HIDDEN-ICE-0.6/ft     Q [0.58, 0.47, 0.57, 0.57, 0.59, 0.62, 0.63, 0.64, 0.62, 0.58, 0.61, 0.61, 0.57] mean 0.59
+  HIDDEN-ICE-0.6/ft     D [0.5, 0.47, 0.44, 0.48, 0.51, 0.49, 0.5, 0.57, 0.54, 0.5, 0.54, 0.51, 0.57] mean 0.51
+  HIDDEN-ICE-0.6/forget Q [0.58, 0.47, 0.57, 0.57, 0.59, 0.62, 0.63, 0.64, 0.62, 0.58, 0.61, 0.61, 0.57] mean 0.59
+  HIDDEN-ICE-0.6/forget D [0.5, 0.3, 0.32, 0.45, 0.45, 0.45, 0.5, 0.44, 0.5, 0.45, 0.48, 0.46, 0.46] mean 0.44
+  BRIDGE-wide/ft        Q [0.29, 0.2, 0.17, 0.16, 0.21, 0.24, 0.26, 0.23, 0.22, 0.28, 0.28, 0.21, 0.29] mean 0.23
+  BRIDGE-wide/ft        D [0.14, 0.12, 0.13, 0.16, 0.18, 0.18, 0.19, 0.16, 0.19, 0.18, 0.2, 0.24, 0.22] mean 0.18
+  T1.5/ft               Q [0.66, 0.67, 0.59, 0.62, 0.66, 0.64, 0.61, 0.66, 0.65, 0.57, 0.6, 0.53, 0.54] mean 0.61
+  T1.5/ft               D [0.6, 0.62, 0.58, 0.59, 0.55, 0.59, 0.62, 0.62, 0.64, 0.62, 0.65, 0.54, 0.54] mean 0.60
+
+ADAPTATION: trained on the map minus trained on CONTROL, tested on the map
+  T1.5           Q 0.54 vs 0.59: -0.05 p=0.375
+  T1.5           D 0.55 vs 0.55: +0.01 p=0.781
+  ICE-mid-0.6    Q 0.56 vs 0.00: +0.56 p=0.008
+  ICE-mid-0.6    D 0.47 vs 0.00: +0.47 p=0.008
+  HIDDEN-ICE-0.6 Q 0.57 vs 0.69: -0.12 p=0.391
+  HIDDEN-ICE-0.6 D 0.58 vs 0.44: +0.14 p=0.008
+
+DYNA-Q MODEL: kept minus forgotten (exam score), and model error in the first 100 episodes
+  ICE-mid-0.6    ep 250-750    0.35 vs 0.30: +0.043 p=0.055
+  ICE-mid-0.6    whole phase   0.41 vs 0.42: -0.008 p=0.727
+  ICE-mid-0.6    last 3 exams  0.44 vs 0.47: -0.025 p=0.469
+  ICE-mid-0.6    Q-learning in the same two runs (should be ~0): +0.000 p=1.000
+  ICE-mid-0.6    model error kept 0.50, CONTROL 0.78
+  ICE-mid-0.6    D minus Q, whole phase: -0.077 p=0.359
+  HIDDEN-ICE-0.6 ep 250-750    0.47 vs 0.36: +0.111 p=0.008
+  HIDDEN-ICE-0.6 whole phase   0.51 vs 0.44: +0.073 p=0.008
+  HIDDEN-ICE-0.6 last 3 exams  0.54 vs 0.46: +0.078 p=0.086
+  HIDDEN-ICE-0.6 Q-learning in the same two runs (should be ~0): +0.000 p=1.000
+  HIDDEN-ICE-0.6 model error kept 0.77, CONTROL 0.78
+  HIDDEN-ICE-0.6 D minus Q, whole phase: -0.079 p=0.203
+
+BRIDGE-wide outer lanes, no head start
+  Q curve [0.0, 0.0, 0.02, 0.04, 0.1, 0.13, 0.16, 0.15, 0.17, 0.22, 0.19, 0.18, 0.23] | last 3 exams per seed [0.15, 0.3, 0.2, 0.0, 0.17, 0.38, 0.0, 0.42]
+  D curve [0.0, 0.0, 0.0, 0.02, 0.05, 0.03, 0.12, 0.06, 0.1, 0.08, 0.06, 0.12, 0.11] | last 3 exams per seed [0.13, 0.01, 0.08, 0.0, 0.22, 0.18, 0.0, 0.15]
+  Q minus D, last 3 exams: +0.11 p=0.094
